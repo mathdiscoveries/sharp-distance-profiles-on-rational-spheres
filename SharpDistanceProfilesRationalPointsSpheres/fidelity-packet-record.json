@@ -1,0 +1,252 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "bbdefaf377216bb8bf422167c51811a1b3eaeeee02d3540e8bff606a2cd53aa6",
+    "lake-manifest.json": "7622fe9532ad01f4b1ef91acd197e4ad81f3cb7dac209badea15b5b3eacb3e4d",
+    "lakefile.toml": "6bbf37f94d2a1955df2f28c115dfb0dfc19d2413b4a79e23be12baad0bcf6b18",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "25f45893374640f9b3e5967de7ba78e9016ea3a5eee60eb420b1bef47b9d3728",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.catalanTerm",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.covering",
+        "details": [
+          "iSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.direction",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.kappa",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.kernelTerm",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.legTest",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.limitAt",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.limitAt",
+        "details": [
+          "Real.sqrt",
+          "iInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.model",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.model",
+        "details": [
+          "Real.sqrt",
+          "iSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.moment",
+        "details": [
+          "ENNReal.toReal",
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.radial",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.radial",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.radialMoment",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.radialMoment",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.radialVolume",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.radialVolume",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.ratios",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.scaledCount",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.scaledCount",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres",
+        "details": [
+          "ENNReal.toReal",
+          "MeasureTheory.integral",
+          "Real.log",
+          "Real.sqrt",
+          "Set.ncard",
+          "tsum"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.sigma",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.spectrum",
+        "details": [
+          "spectrum"
+        ],
+        "kind": "shadows_library_name"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.tailK",
+        "details": [
+          "Exists.choose",
+          "MeasureTheory.integral",
+          "tsum"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.tailSum",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.tailSum",
+        "details": [
+          "Real.sqrt",
+          "tsum"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpDistanceProfilesRationalPointsSpheres.weight",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      }
+    ],
+    "nonvacuity": {
+      "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres": "∃ (d : ℕ) (N : ℕ) (_ : 1 ≤ d) (_ : 1 ≤ N) (A : Set (Fin (d + 2) → ZMod N)) (_ : A.Nonempty ∧ ∃ (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)), SharpDistanceProfilesRationalPointsSpheres.allowed A v) (ρ : ℝ) (_ : 0 < ρ) (_ : ρ < 1), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres": "aa8c105e94e9b5481ee1994ffcad10b992313ea6fb7dee1d0b94c179c7d4ccc4"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "SharpDistanceProfilesRationalPointsSpheres"
+}

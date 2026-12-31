@@ -1,0 +1,622 @@
+{
+  "definitions": [
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ZMod N"
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.allowed",
+      "type": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) → Prop",
+      "type_typed": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type) → Prop",
+      "value": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)) =>\n  (fun (i : Fin (d + 2)) => ↑(↑v i)) ∈ A",
+      "value_typed": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N))\n    (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) =>\n  (fun (i : Fin (d + 2)) => (↑((↑v : Fin (d + 2) → ℤ) i) : ZMod N)) ∈ A"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.catalanTerm",
+      "type": "ℕ → ℝ",
+      "value": "fun (l : ℕ) => (-1) ^ l / (2 * ↑l + 1) ^ 2",
+      "value_typed": "fun (l : ℕ) => (-1) ^ l / (2 * (↑l : ℝ) + 1) ^ 2"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.cosetRel",
+      "type": "(d : ℕ) → ℕ → Setoid ↑(SharpDistanceProfilesRationalPointsSpheres.motions d)",
+      "type_typed": "(d : ℕ) → ℕ → Setoid (↑(SharpDistanceProfilesRationalPointsSpheres.motions d) : Type)",
+      "value": "fun (d N : ℕ) =>\n  Setoid.ker fun (g : ↑(SharpDistanceProfilesRationalPointsSpheres.motions d)) =>\n    (fun (h : Matrix (Fin (d + 2)) (Fin (d + 2)) ℝ) => ↑g * h) '' SharpDistanceProfilesRationalPointsSpheres.gamma d N",
+      "value_typed": "fun (d N : ℕ) =>\n  Setoid.ker fun (g : (↑(SharpDistanceProfilesRationalPointsSpheres.motions d) : Type)) =>\n    (fun (h : Matrix (Fin (d + 2)) (Fin (d + 2)) ℝ) => (↑g : Matrix (Fin (d + 2)) (Fin (d + 2)) ℝ) * h) ''\n      SharpDistanceProfilesRationalPointsSpheres.gamma d N"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.covering",
+      "type": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ℝ → ℝ → ENNReal",
+      "value": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (L T : ℝ) =>\n  ⨆ (x : ↑(Metric.sphere 0 1)), SharpDistanceProfilesRationalPointsSpheres.nearest A L T x",
+      "value_typed": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (L T : ℝ) =>\n  ⨆ (x : (↑(Metric.sphere 0 1) : Type)), SharpDistanceProfilesRationalPointsSpheres.nearest A L T x"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.density",
+      "type": "{d : ℕ} → Set ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) → ℝ",
+      "type_typed": "{d : ℕ} → Set (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type) → ℝ",
+      "value": "fun {d : ℕ} (i : Set ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)) =>\n  Filter.atTop.limUnder (SharpDistanceProfilesRationalPointsSpheres.scaledCount i)",
+      "value_typed": "fun {d : ℕ} (i : Set (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) =>\n  Filter.atTop.limUnder (SharpDistanceProfilesRationalPointsSpheres.scaledCount i)"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Int.cast : ℤ → ℝ"
+          ],
+          "name": "SharpDistanceProfilesRationalPointsSpheres.direction.eq_1",
+          "statement": "∀ {d : ℕ} (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)), SharpDistanceProfilesRationalPointsSpheres.direction v = WithLp.toLp 2 fun (i : Fin (d + 1)) => (↑((↑v : Fin (d + 2) → ℤ) i.castSucc) : ℝ) / SharpDistanceProfilesRationalPointsSpheres.height v"
+        }
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.direction",
+      "type": "{d : ℕ} → ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) → EuclideanSpace ℝ (Fin (d + 1))",
+      "type_typed": "{d : ℕ} → (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type) → EuclideanSpace ℝ (Fin (d + 1))",
+      "value": "fun {d : ℕ} (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)) =>\n  WithLp.toLp 2 fun (i : Fin (d + 1)) => ↑(↑v i.castSucc) / SharpDistanceProfilesRationalPointsSpheres.height v",
+      "value_typed": "fun {d : ℕ} (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) =>\n  WithLp.toLp 2 fun (i : Fin (d + 1)) =>\n    (↑((↑v : Fin (d + 2) → ℤ) i.castSucc) : ℝ) / SharpDistanceProfilesRationalPointsSpheres.height v"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.fixedK",
+      "type": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ℝ → ℝ",
+      "value": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (α : ℝ) =>\n  SharpDistanceProfilesRationalPointsSpheres.tailK A α (if α = 0 then 0 else ⊤)"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.future",
+      "type": "(d : ℕ) → (Fin (d + 2) → ℝ) → Prop",
+      "value": "fun (d : ℕ) (x : Fin (d + 2) → ℝ) =>\n  0 < x (Fin.last (d + 1)) ∧ SharpDistanceProfilesRationalPointsSpheres.lorentz d x x = 0"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ZMod N",
+        "Int.cast : ℤ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.gamma",
+      "type": "(d : ℕ) → ℕ → Set (Matrix (Fin (d + 2)) (Fin (d + 2)) ℝ)",
+      "value": "fun (d N : ℕ) =>\n  {g : Matrix (Fin (d + 2)) (Fin (d + 2)) ℝ |\n    g ∈ SharpDistanceProfilesRationalPointsSpheres.motions d ∧\n      ∀ (i j : Fin (d + 2)), ∃ (z : ℤ), g i j = ↑z ∧ ↑z = if i = j then 1 else 0}",
+      "value_typed": "fun (d N : ℕ) =>\n  {g : Matrix (Fin (d + 2)) (Fin (d + 2)) ℝ |\n    g ∈ SharpDistanceProfilesRationalPointsSpheres.motions d ∧\n      ∀ (i j : Fin (d + 2)), ∃ (z : ℤ), g i j = (↑z : ℝ) ∧ (↑z : ZMod N) = if i = j then 1 else 0}"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.height",
+      "type": "{d : ℕ} → ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) → ℝ",
+      "type_typed": "{d : ℕ} → (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type) → ℝ",
+      "value": "fun {d : ℕ} (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)) => ↑(↑v (Fin.last (d + 1)))",
+      "value_typed": "fun {d : ℕ} (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) =>\n  (↑((↑v : Fin (d + 2) → ℤ) (Fin.last (d + 1))) : ℝ)"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.inWindow",
+      "type": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ℝ → ℝ → ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) → Prop",
+      "type_typed": "{d N : ℕ} →\n  Set (Fin (d + 2) → ZMod N) → ℝ → ℝ → (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type) → Prop",
+      "value": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (L T : ℝ)\n    (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)) =>\n  SharpDistanceProfilesRationalPointsSpheres.allowed A v ∧\n    L ≤ SharpDistanceProfilesRationalPointsSpheres.height v ∧ SharpDistanceProfilesRationalPointsSpheres.height v ≤ T",
+      "value_typed": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (L T : ℝ)\n    (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) =>\n  SharpDistanceProfilesRationalPointsSpheres.allowed A v ∧\n    L ≤ SharpDistanceProfilesRationalPointsSpheres.height v ∧ SharpDistanceProfilesRationalPointsSpheres.height v ≤ T"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "SharpDistanceProfilesRationalPointsSpheres.kappa.eq_1",
+          "statement": "∀ (d : ℕ), SharpDistanceProfilesRationalPointsSpheres.kappa d = MeasureTheory.volume.real (Metric.ball 0 1) / (((↑d : ℝ) + 1) * MeasureTheory.volume.real (Metric.ball 0 1))"
+        }
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.kappa",
+      "type": "ℕ → ℝ",
+      "value": "fun (d : ℕ) => MeasureTheory.volume.real (Metric.ball 0 1) / ((↑d + 1) * MeasureTheory.volume.real (Metric.ball 0 1))",
+      "value_typed": "fun (d : ℕ) =>\n  MeasureTheory.volume.real (Metric.ball 0 1) / (((↑d : ℝ) + 1) * MeasureTheory.volume.real (Metric.ball 0 1))"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.kernelTerm",
+      "type": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ℝ → ENNReal → ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) → ℝ → ℝ",
+      "type_typed": "{d N : ℕ} →\n  Set (Fin (d + 2) → ZMod N) → ℝ → ENNReal → (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type) → ℝ → ℝ",
+      "value": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (β : ℝ) (lam : ENNReal)\n    (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)) (s : ℝ) =>\n  s ^ (d - 1) *\n    SharpDistanceProfilesRationalPointsSpheres.radialVolume d (SharpDistanceProfilesRationalPointsSpheres.spectrum A v)\n      β (SharpDistanceProfilesRationalPointsSpheres.allowed A v ∧ lam ≤ ENNReal.ofReal (s ^ 2)) s",
+      "value_typed": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (β : ℝ) (lam : ENNReal)\n    (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) (s : ℝ) =>\n  s ^ (d - 1) *\n    SharpDistanceProfilesRationalPointsSpheres.radialVolume d (SharpDistanceProfilesRationalPointsSpheres.spectrum A v)\n      β (SharpDistanceProfilesRationalPointsSpheres.allowed A v ∧ lam ≤ ENNReal.ofReal (s ^ 2)) s"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.legClasses",
+      "type": "(j : ℕ) → Set (Fin 4 → ZMod (2 ^ j))",
+      "value": "fun (j : ℕ) => {a : Fin 4 → ZMod (2 ^ j) | ∀ (i : Fin 3), a i.castSucc ≠ 0}"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.legTest",
+      "type": "(j : ℕ) → ℕ → ZMod (2 ^ j) → ZMod (2 ^ j) → Prop",
+      "value": "fun (j e : ℕ) (a b : ZMod (2 ^ j)) =>\n  have m := 2 ^ (j - 1);\n  if e ≤ 2 * j - 4 then True\n  else\n    if e = 2 * j - 3 then ¬(a = 0 ∧ b = 0 ∨ a = m ∧ b = m) else if e = 2 * j - 2 then a ≠ m ∧ b ≠ m else a ≠ 0 ∧ b ≠ 0"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.limitAt",
+      "type": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ℝ → ↑(SharpDistanceProfilesRationalPointsSpheres.motions d) → ENNReal",
+      "type_typed": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ℝ → (↑(SharpDistanceProfilesRationalPointsSpheres.motions d) : Type) → ENNReal",
+      "value": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (α : ℝ) (g : ↑(SharpDistanceProfilesRationalPointsSpheres.motions d)) =>\n  ⨅ (w : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)),\n    ⨅ (_ : SharpDistanceProfilesRationalPointsSpheres.allowed A w),\n      have y := (↑g).mulVec fun (i : Fin (d + 2)) => ↑(↑w i);\n      have k := y (Fin.last (d + 1));\n      have z := y (Fin.last d).castSucc;\n      have U := (k + z) / 2;\n      have W := (k - z) / 2;\n      ⨅ (_ : 0 < U ∧ α ≤ U ∧ U ≤ 1), ENNReal.ofReal (2 * √(W / U))",
+      "value_typed": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (α : ℝ)\n    (g : (↑(SharpDistanceProfilesRationalPointsSpheres.motions d) : Type)) =>\n  ⨅ (w : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)),\n    ⨅ (_ : SharpDistanceProfilesRationalPointsSpheres.allowed A w),\n      have y :=\n        (↑g : Matrix (Fin (d + 2)) (Fin (d + 2)) ℝ).mulVec fun (i : Fin (d + 2)) => (↑((↑w : Fin (d + 2) → ℤ) i) : ℝ);\n      have k := y (Fin.last (d + 1));\n      have z := y (Fin.last d).castSucc;\n      have U := (k + z) / 2;\n      have W := (k - z) / 2;\n      ⨅ (_ : 0 < U ∧ α ≤ U ∧ U ≤ 1), ENNReal.ofReal (2 * √(W / U))"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.limitY",
+      "type": "{d N : ℕ} →\n  Set (Fin (d + 2) → ZMod N) → ℝ → Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N) → ENNReal",
+      "value": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (α : ℝ)\n    (q : Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N)) =>\n  SharpDistanceProfilesRationalPointsSpheres.limitAt A α q.out"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.lorentz",
+      "type": "(d : ℕ) → (Fin (d + 2) → ℝ) → (Fin (d + 2) → ℝ) → ℝ",
+      "value": "fun (d : ℕ) (x y : Fin (d + 2) → ℝ) =>\n  x (Fin.last (d + 1)) * y (Fin.last (d + 1)) - ∑ i : Fin (d + 1), x i.castSucc * y i.castSucc"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.model",
+      "type": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ℝ → ℝ → ↑(Metric.sphere 0 1) → ℝ",
+      "type_typed": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ℝ → ℝ → (↑(Metric.sphere 0 1) : Type) → ℝ",
+      "value": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (L T : ℝ) (x : ↑(Metric.sphere 0 1)) =>\n  ⨆ (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)),\n    SharpDistanceProfilesRationalPointsSpheres.profile (SharpDistanceProfilesRationalPointsSpheres.spectrum A v) (L / T)\n        (SharpDistanceProfilesRationalPointsSpheres.inWindow A L T v)\n        (√(SharpDistanceProfilesRationalPointsSpheres.height v * T) *\n          dist (↑x) (SharpDistanceProfilesRationalPointsSpheres.direction v)) /\n      √(SharpDistanceProfilesRationalPointsSpheres.height v * T)",
+      "value_typed": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (L T : ℝ) (x : (↑(Metric.sphere 0 1) : Type)) =>\n  ⨆ (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)),\n    SharpDistanceProfilesRationalPointsSpheres.profile (SharpDistanceProfilesRationalPointsSpheres.spectrum A v) (L / T)\n        (SharpDistanceProfilesRationalPointsSpheres.inWindow A L T v)\n        (√(SharpDistanceProfilesRationalPointsSpheres.height v * T) *\n          dist (↑x : EuclideanSpace ℝ (Fin (d + 1))) (SharpDistanceProfilesRationalPointsSpheres.direction v)) /\n      √(SharpDistanceProfilesRationalPointsSpheres.height v * T)"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.moment",
+      "type": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ℝ → ℝ → ℝ → ℝ",
+      "value": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (α p T : ℝ) =>\n  ∫ (x : ↑(Metric.sphere 0 1)),\n    (T * (SharpDistanceProfilesRationalPointsSpheres.nearest A (α * T) T x).toReal) ^\n      p ∂SharpDistanceProfilesRationalPointsSpheres.sigma d",
+      "value_typed": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (α p T : ℝ) =>\n  ∫ (x : (↑(Metric.sphere 0 1) : Type)),\n    (T * (SharpDistanceProfilesRationalPointsSpheres.nearest A (α * T) T x).toReal) ^\n      p ∂SharpDistanceProfilesRationalPointsSpheres.sigma d"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.motions",
+      "type": "(d : ℕ) → Set (Matrix (Fin (d + 2)) (Fin (d + 2)) ℝ)",
+      "value": "fun (d : ℕ) =>\n  {g : Matrix (Fin (d + 2)) (Fin (d + 2)) ℝ |\n    g.det = 1 ∧\n      (∀ (x y : Fin (d + 2) → ℝ),\n          SharpDistanceProfilesRationalPointsSpheres.lorentz d (g.mulVec x) (g.mulVec y) =\n            SharpDistanceProfilesRationalPointsSpheres.lorentz d x y) ∧\n        ∀ (x : Fin (d + 2) → ℝ),\n          SharpDistanceProfilesRationalPointsSpheres.future d (g.mulVec x) ↔\n            SharpDistanceProfilesRationalPointsSpheres.future d x}"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.nearest",
+      "type": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ℝ → ℝ → ↑(Metric.sphere 0 1) → ENNReal",
+      "type_typed": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ℝ → ℝ → (↑(Metric.sphere 0 1) : Type) → ENNReal",
+      "value": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (L T : ℝ) (x : ↑(Metric.sphere 0 1)) =>\n  Metric.infEDist (↑x)\n    (SharpDistanceProfilesRationalPointsSpheres.direction ''\n      {w : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) |\n        SharpDistanceProfilesRationalPointsSpheres.inWindow A L T w})",
+      "value_typed": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (L T : ℝ) (x : (↑(Metric.sphere 0 1) : Type)) =>\n  Metric.infEDist (↑x : EuclideanSpace ℝ (Fin (d + 1)))\n    (SharpDistanceProfilesRationalPointsSpheres.direction ''\n      {w : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type) |\n        SharpDistanceProfilesRationalPointsSpheres.inWindow A L T w})"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.orbit",
+      "type": "{d : ℕ} →\n  ℕ →\n    ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) →\n      Set ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)",
+      "type_typed": "{d : ℕ} →\n  ℕ →\n    (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type) →\n      Set (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)",
+      "value": "fun {d : ℕ} (N : ℕ) (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)) =>\n  {w : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) |\n    ∃ g ∈ SharpDistanceProfilesRationalPointsSpheres.gamma d N,\n      (g.mulVec fun (i : Fin (d + 2)) => ↑(↑v i)) = fun (i : Fin (d + 2)) => ↑(↑w i)}",
+      "value_typed": "fun {d : ℕ} (N : ℕ) (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) =>\n  {w : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type) |\n    ∃ g ∈ SharpDistanceProfilesRationalPointsSpheres.gamma d N,\n      (g.mulVec fun (i : Fin (d + 2)) => (↑((↑v : Fin (d + 2) → ℤ) i) : ℝ)) = fun (i : Fin (d + 2)) =>\n        (↑((↑w : Fin (d + 2) → ℤ) i) : ℝ)}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.polarHeights",
+      "type": "ℕ → ℝ → Set ℕ",
+      "value": "fun (j : ℕ) (T : ℝ) =>\n  {k : ℕ | 0 < k ∧ ↑k ≤ T ∧ ∃ (a : ℤ) (b : ℤ), 2 * ↑k - 1 = a ^ 2 + b ^ 2 ∧ ¬2 ^ j ∣ a ∧ ¬2 ^ j ∣ b ∧ ¬2 ^ j ∣ ↑k - 1}",
+      "value_typed": "fun (j : ℕ) (T : ℝ) =>\n  {k : ℕ |\n    0 < k ∧\n      (↑k : ℝ) ≤ T ∧\n        ∃ (a : ℤ) (b : ℤ), 2 * (↑k : ℤ) - 1 = a ^ 2 + b ^ 2 ∧ ¬2 ^ j ∣ a ∧ ¬2 ^ j ∣ b ∧ ¬2 ^ j ∣ (↑k : ℤ) - 1}"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.poles",
+      "type": "Set ↑(Metric.sphere 0 1)",
+      "type_typed": "Set (↑(Metric.sphere 0 1) : Type)",
+      "value": "{x : ↑(Metric.sphere 0 1) |\n  ∃ (i : Fin 3) (s : ℝ), (s = 1 ∨ s = -1) ∧ ∀ (k : Fin 3), (↑x).ofLp k = if k = i then s else 0}",
+      "value_typed": "{x : (↑(Metric.sphere 0 1) : Type) |\n  ∃ (i : Fin 3) (s : ℝ),\n    (s = 1 ∨ s = -1) ∧ ∀ (k : Fin 3), (↑x : EuclideanSpace ℝ (Fin (2 + 1))).ofLp k = if k = i then s else 0}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.primitive",
+      "type": "(d : ℕ) → Set (Fin (d + 2) → ℤ)",
+      "value": "fun (d : ℕ) =>\n  {v : Fin (d + 2) → ℤ |\n    0 < v (Fin.last (d + 1)) ∧\n      v (Fin.last (d + 1)) ^ 2 = ∑ i : Fin (d + 1), v i.castSucc ^ 2 ∧\n        ∀ (n : ℕ), (∀ (i : Fin (d + 2)), ↑n ∣ v i) → n = 1}",
+      "value_typed": "fun (d : ℕ) =>\n  {v : Fin (d + 2) → ℤ |\n    0 < v (Fin.last (d + 1)) ∧\n      v (Fin.last (d + 1)) ^ 2 = ∑ i : Fin (d + 1), v i.castSucc ^ 2 ∧\n        ∀ (n : ℕ), (∀ (i : Fin (d + 2)), (↑n : ℤ) ∣ v i) → n = 1}"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.profile",
+      "type": "Set ℕ → ℝ → Prop → ℝ → ℝ",
+      "value": "fun (B : Set ℕ) (β : ℝ) (e : Prop) (r : ℝ) =>\n  Metric.infDist r\n    (if e then insert 0 (SharpDistanceProfilesRationalPointsSpheres.radial B β)\n    else SharpDistanceProfilesRationalPointsSpheres.radial B β)"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.pullEvent",
+      "type": "{d N : ℕ} →\n  ↑(SharpDistanceProfilesRationalPointsSpheres.motions d) →\n    Set (Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N)) →\n      Set (Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N))",
+      "type_typed": "{d N : ℕ} →\n  (↑(SharpDistanceProfilesRationalPointsSpheres.motions d) : Type) →\n    Set (Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N)) →\n      Set (Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N))",
+      "value": "fun {d N : ℕ} (a : ↑(SharpDistanceProfilesRationalPointsSpheres.motions d))\n    (E : Set (Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N))) =>\n  {q : Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N) |\n    ∃ (g : ↑(SharpDistanceProfilesRationalPointsSpheres.motions d)) (h :\n      ↑(SharpDistanceProfilesRationalPointsSpheres.motions d)), ⟦g⟧ = q ∧ ↑h = ↑a * ↑g ∧ ⟦h⟧ ∈ E}",
+      "value_typed": "fun {d N : ℕ} (a : (↑(SharpDistanceProfilesRationalPointsSpheres.motions d) : Type))\n    (E : Set (Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N))) =>\n  {q : Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N) |\n    ∃ (g : (↑(SharpDistanceProfilesRationalPointsSpheres.motions d) : Type)) (h :\n      (↑(SharpDistanceProfilesRationalPointsSpheres.motions d) : Type)),\n      ⟦g⟧ = q ∧\n        (↑h : Matrix (Fin (d + 2)) (Fin (d + 2)) ℝ) =\n            (↑a : Matrix (Fin (d + 2)) (Fin (d + 2)) ℝ) * (↑g : Matrix (Fin (d + 2)) (Fin (d + 2)) ℝ) ∧\n          ⟦h⟧ ∈ E}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.radial",
+      "type": "Set ℕ → ℝ → Set ℝ",
+      "value": "fun (B : Set ℕ) (β : ℝ) => {r : ℝ | ∃ n ∈ B, √(2 * ↑n) ≤ r ∧ (β = 0 ∨ r ≤ √(2 * ↑n) / √β)}",
+      "value_typed": "fun (B : Set ℕ) (β : ℝ) => {r : ℝ | ∃ n ∈ B, √(2 * (↑n : ℝ)) ≤ r ∧ (β = 0 ∨ r ≤ √(2 * (↑n : ℝ)) / √β)}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.radialMoment",
+      "type": "ℕ → Set ℕ → ℝ → Prop → ℝ → ℝ",
+      "value": "fun (d : ℕ) (B : Set ℕ) (β : ℝ) (e : Prop) (p : ℝ) =>\n  ↑d * SharpDistanceProfilesRationalPointsSpheres.kappa d *\n    ∫ (r : ℝ) in Set.Ici 0, r ^ (d - 1) * SharpDistanceProfilesRationalPointsSpheres.profile B β e r ^ p",
+      "value_typed": "fun (d : ℕ) (B : Set ℕ) (β : ℝ) (e : Prop) (p : ℝ) =>\n  (↑d : ℝ) * SharpDistanceProfilesRationalPointsSpheres.kappa d *\n    ∫ (r : ℝ) in Set.Ici 0, r ^ (d - 1) * SharpDistanceProfilesRationalPointsSpheres.profile B β e r ^ p"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.radialVolume",
+      "type": "ℕ → Set ℕ → ℝ → Prop → ℝ → ℝ",
+      "value": "fun (d : ℕ) (B : Set ℕ) (β : ℝ) (e : Prop) (s : ℝ) =>\n  ↑d * SharpDistanceProfilesRationalPointsSpheres.kappa d *\n    ∫ (r : ℝ) in {r : ℝ | 0 ≤ r ∧ s < SharpDistanceProfilesRationalPointsSpheres.profile B β e r}, r ^ (d - 1)",
+      "value_typed": "fun (d : ℕ) (B : Set ℕ) (β : ℝ) (e : Prop) (s : ℝ) =>\n  (↑d : ℝ) * SharpDistanceProfilesRationalPointsSpheres.kappa d *\n    ∫ (r : ℝ) in {r : ℝ | 0 ≤ r ∧ s < SharpDistanceProfilesRationalPointsSpheres.profile B β e r}, r ^ (d - 1)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.ratios",
+      "type": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → Set ℝ",
+      "value": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) =>\n  {x : ℝ |\n    ∃ (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)) (n : ℕ),\n      x =\n        ↑(Nat.nth (fun (x : ℕ) => x ∈ SharpDistanceProfilesRationalPointsSpheres.spectrum A v) n) /\n          ↑(Nat.nth (fun (x : ℕ) => x ∈ SharpDistanceProfilesRationalPointsSpheres.spectrum A v) (n + 1))}",
+      "value_typed": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) =>\n  {x : ℝ |\n    ∃ (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) (n : ℕ),\n      x =\n        (↑(Nat.nth (fun (x : ℕ) => x ∈ SharpDistanceProfilesRationalPointsSpheres.spectrum A v) n) : ℝ) /\n          (↑(Nat.nth (fun (x : ℕ) => x ∈ SharpDistanceProfilesRationalPointsSpheres.spectrum A v) (n + 1)) : ℝ)}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.scaledCount",
+      "type": "{d : ℕ} → Set ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) → ℝ → ℝ",
+      "type_typed": "{d : ℕ} → Set (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type) → ℝ → ℝ",
+      "value": "fun {d : ℕ} (i : Set ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)) (X : ℝ) =>\n  ↑{v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) |\n          v ∈ i ∧ SharpDistanceProfilesRationalPointsSpheres.height v ≤ X}.ncard /\n    X ^ d",
+      "value_typed": "fun {d : ℕ} (i : Set (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) (X : ℝ) =>\n  (↑{v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type) |\n            v ∈ i ∧ SharpDistanceProfilesRationalPointsSpheres.height v ≤ X}.ncard :\n      ℝ) /\n    X ^ d"
+    },
+    {
+      "equations": [
+        {
+          "name": "SharpDistanceProfilesRationalPointsSpheres.sigma.eq_1",
+          "statement": "∀ (d : ℕ), SharpDistanceProfilesRationalPointsSpheres.sigma d = ((MeasureTheory.volume.toSphere : Set (↑(Metric.sphere 0 1) : Type) → ENNReal) Set.univ)⁻¹ • MeasureTheory.volume.toSphere"
+        }
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.sigma",
+      "type": "(d : ℕ) → MeasureTheory.Measure ↑(Metric.sphere 0 1)",
+      "type_typed": "(d : ℕ) → MeasureTheory.Measure (↑(Metric.sphere 0 1) : Type)",
+      "value": "fun (d : ℕ) =>\n  have area := MeasureTheory.volume.toSphere;\n  (area Set.univ)⁻¹ • area",
+      "value_typed": "fun (d : ℕ) =>\n  have area := MeasureTheory.volume.toSphere;\n  ((area : Set (↑(Metric.sphere 0 1) : Type) → ENNReal) Set.univ)⁻¹ • area"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.spectrum",
+      "type": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) → Set ℕ",
+      "type_typed": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type) → Set ℕ",
+      "value": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)) =>\n  {n : ℕ |\n    0 < n ∧\n      ∃ (w : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)),\n        SharpDistanceProfilesRationalPointsSpheres.allowed A w ∧\n          ↑v (Fin.last (d + 1)) * ↑w (Fin.last (d + 1)) - ∑ i : Fin (d + 1), ↑v i.castSucc * ↑w i.castSucc = ↑n}",
+      "value_typed": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N))\n    (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) =>\n  {n : ℕ |\n    0 < n ∧\n      ∃ (w : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)),\n        SharpDistanceProfilesRationalPointsSpheres.allowed A w ∧\n          (↑v : Fin (d + 2) → ℤ) (Fin.last (d + 1)) * (↑w : Fin (d + 2) → ℤ) (Fin.last (d + 1)) -\n              ∑ i : Fin (d + 1), (↑v : Fin (d + 2) → ℤ) i.castSucc * (↑w : Fin (d + 2) → ℤ) i.castSucc =\n            (↑n : ℤ)}"
+    },
+    {
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.tail",
+      "type": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ℝ → ℝ → ℝ → ℝ",
+      "value": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (L T t : ℝ) =>\n  (SharpDistanceProfilesRationalPointsSpheres.sigma d).real\n    {x : ↑(Metric.sphere 0 1) |\n      ENNReal.ofReal t < ENNReal.ofReal T * SharpDistanceProfilesRationalPointsSpheres.nearest A L T x}",
+      "value_typed": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (L T t : ℝ) =>\n  (SharpDistanceProfilesRationalPointsSpheres.sigma d).real\n    {x : (↑(Metric.sphere 0 1) : Type) |\n      ENNReal.ofReal t < ENNReal.ofReal T * SharpDistanceProfilesRationalPointsSpheres.nearest A L T x}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "SharpDistanceProfilesRationalPointsSpheres.tailK.eq_1",
+          "statement": "∀ {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (β : ℝ) (lam : ENNReal), SharpDistanceProfilesRationalPointsSpheres.tailK A β lam = 2 * (↑d : ℝ) * ∑' (i : (↑(Set.range (SharpDistanceProfilesRationalPointsSpheres.orbit N)) : Type)), SharpDistanceProfilesRationalPointsSpheres.density (↑i : Set (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) * ∫ (s : ℝ) in Set.Ici 0, SharpDistanceProfilesRationalPointsSpheres.kernelTerm A β lam (Exists.choose ⋯) s"
+        }
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.tailK",
+      "type": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ℝ → ENNReal → ℝ",
+      "value": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (β : ℝ) (lam : ENNReal) =>\n  2 * ↑d *\n    ∑' (i : ↑(Set.range (SharpDistanceProfilesRationalPointsSpheres.orbit N))),\n      SharpDistanceProfilesRationalPointsSpheres.density ↑i *\n        ∫ (s : ℝ) in Set.Ici 0, SharpDistanceProfilesRationalPointsSpheres.kernelTerm A β lam (Exists.choose ⋯) s",
+      "value_typed": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (β : ℝ) (lam : ENNReal) =>\n  2 * (↑d : ℝ) *\n    ∑' (i : (↑(Set.range (SharpDistanceProfilesRationalPointsSpheres.orbit N)) : Type)),\n      SharpDistanceProfilesRationalPointsSpheres.density\n          (↑i : Set (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) *\n        ∫ (s : ℝ) in Set.Ici 0, SharpDistanceProfilesRationalPointsSpheres.kernelTerm A β lam (Exists.choose ⋯) s"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.tailSum",
+      "type": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ℝ → ℝ → ℝ → ℝ",
+      "value": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (L T t : ℝ) =>\n  ∑' (v :\n    { v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) //\n      SharpDistanceProfilesRationalPointsSpheres.height v ≤ T }),\n    (SharpDistanceProfilesRationalPointsSpheres.height ↑v * T) ^ (-↑d / 2) *\n      SharpDistanceProfilesRationalPointsSpheres.radialVolume d\n        (SharpDistanceProfilesRationalPointsSpheres.spectrum A ↑v) (L / T)\n        (SharpDistanceProfilesRationalPointsSpheres.inWindow A L T ↑v)\n        (t * √(SharpDistanceProfilesRationalPointsSpheres.height ↑v / T))",
+      "value_typed": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (L T t : ℝ) =>\n  ∑' (v :\n    { v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type) //\n      SharpDistanceProfilesRationalPointsSpheres.height v ≤ T }),\n    (SharpDistanceProfilesRationalPointsSpheres.height\n            (↑v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) *\n          T) ^\n        (-(↑d : ℝ) / 2) *\n      SharpDistanceProfilesRationalPointsSpheres.radialVolume d\n        (SharpDistanceProfilesRationalPointsSpheres.spectrum A\n          (↑v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)))\n        (L / T)\n        (SharpDistanceProfilesRationalPointsSpheres.inWindow A L T\n          (↑v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)))\n        (t *\n          √(SharpDistanceProfilesRationalPointsSpheres.height\n                (↑v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) /\n              T))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpDistanceProfilesRationalPointsSpheres.weight",
+      "type": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ℝ → ℝ → ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) → ℝ",
+      "type_typed": "{d N : ℕ} → Set (Fin (d + 2) → ZMod N) → ℝ → ℝ → (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type) → ℝ",
+      "value": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (α p : ℝ)\n    (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)) =>\n  SharpDistanceProfilesRationalPointsSpheres.height v ^ (-(↑d + p) / 2) *\n    SharpDistanceProfilesRationalPointsSpheres.radialMoment d (SharpDistanceProfilesRationalPointsSpheres.spectrum A v)\n      α (SharpDistanceProfilesRationalPointsSpheres.allowed A v ∧ α = 0) p",
+      "value_typed": "fun {d N : ℕ} (A : Set (Fin (d + 2) → ZMod N)) (α p : ℝ)\n    (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) =>\n  SharpDistanceProfilesRationalPointsSpheres.height v ^ (-((↑d : ℝ) + p) / 2) *\n    SharpDistanceProfilesRationalPointsSpheres.radialMoment d (SharpDistanceProfilesRationalPointsSpheres.spectrum A v)\n      α (SharpDistanceProfilesRationalPointsSpheres.allowed A v ∧ α = 0) p"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.catalanTerm",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.covering",
+      "details": [
+        "iSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.direction",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.kappa",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.kernelTerm",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.legTest",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.limitAt",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.limitAt",
+      "details": [
+        "Real.sqrt",
+        "iInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.model",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.model",
+      "details": [
+        "Real.sqrt",
+        "iSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.moment",
+      "details": [
+        "ENNReal.toReal",
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.radial",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.radial",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.radialMoment",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.radialMoment",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.radialVolume",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.radialVolume",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.ratios",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.scaledCount",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.scaledCount",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres",
+      "details": [
+        "ENNReal.toReal",
+        "MeasureTheory.integral",
+        "Real.log",
+        "Real.sqrt",
+        "Set.ncard",
+        "tsum"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.sigma",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ENNReal"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.spectrum",
+      "details": [
+        "spectrum"
+      ],
+      "kind": "shadows_library_name"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.tailK",
+      "details": [
+        "Exists.choose",
+        "MeasureTheory.integral",
+        "tsum"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.tailSum",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.tailSum",
+      "details": [
+        "Real.sqrt",
+        "tsum"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.weight",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ZMod (2 ^ j)",
+        "Nat.cast : ℕ → ℝ",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres",
+      "statement": "∀ (d N : ℕ),\n  1 ≤ d →\n    1 ≤ N →\n      ∀ (A : Set (Fin (d + 2) → ZMod N)),\n        (A.Nonempty ∧ ∃ (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)), SharpDistanceProfilesRationalPointsSpheres.allowed A v) →\n          ∀ (ρ : ℝ),\n            0 < ρ →\n              ρ < 1 →\n                (Set.range (SharpDistanceProfilesRationalPointsSpheres.orbit N)).Finite ∧\n                  (∀ (X : ℝ), {v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) | SharpDistanceProfilesRationalPointsSpheres.height v ≤ X}.Finite) ∧\n                    (∀ i ∈ Set.range (SharpDistanceProfilesRationalPointsSpheres.orbit N), Filter.Tendsto (SharpDistanceProfilesRationalPointsSpheres.scaledCount i) Filter.atTop (nhds (SharpDistanceProfilesRationalPointsSpheres.density i)) ∧ 0 < SharpDistanceProfilesRationalPointsSpheres.density i) ∧\n                      (∀ (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)), (SharpDistanceProfilesRationalPointsSpheres.spectrum A v).Infinite ∧ ∀ w ∈ SharpDistanceProfilesRationalPointsSpheres.orbit N v, (SharpDistanceProfilesRationalPointsSpheres.allowed A w ↔ SharpDistanceProfilesRationalPointsSpheres.allowed A v) ∧ SharpDistanceProfilesRationalPointsSpheres.spectrum A w = SharpDistanceProfilesRationalPointsSpheres.spectrum A v) ∧\n                        MeasureTheory.IsProbabilityMeasure (SharpDistanceProfilesRationalPointsSpheres.sigma d) ∧\n                          (∀ (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)), ∀ β ∈ Set.Ico 0 1, (∀ (e : Prop), (∀ (s : ℝ), 0 ≤ s → MeasureTheory.IntegrableOn (fun (r : ℝ) => r ^ (d - 1)) {r : ℝ | 0 ≤ r ∧ s < SharpDistanceProfilesRationalPointsSpheres.profile (SharpDistanceProfilesRationalPointsSpheres.spectrum A v) β e r} MeasureTheory.volume) ∧ ∀ (p : ℝ), 0 < p → MeasureTheory.IntegrableOn (fun (r : ℝ) => r ^ (d - 1) * SharpDistanceProfilesRationalPointsSpheres.profile (SharpDistanceProfilesRationalPointsSpheres.spectrum A v) β e r ^ p) (Set.Ici 0) MeasureTheory.volume) ∧ ∀ (lam : ENNReal), MeasureTheory.IntegrableOn (SharpDistanceProfilesRationalPointsSpheres.kernelTerm A β lam v) (Set.Ici 0) MeasureTheory.volume) ∧\n                            (∃ (C : ℝ), 0 < C ∧ ∀ᶠ (T : ℝ) in Filter.atTop, 0 < T ∧ ∀ L ∈ Set.Icc 0 (ρ * T), SharpDistanceProfilesRationalPointsSpheres.covering A L T < ⊤ ∧ (∀ (x : ↑(Metric.sphere 0 1)), SharpDistanceProfilesRationalPointsSpheres.nearest A L T x < ⊤ ∧ IsLUB (Set.range fun (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)) => SharpDistanceProfilesRationalPointsSpheres.profile (SharpDistanceProfilesRationalPointsSpheres.spectrum A v) (L / T) (SharpDistanceProfilesRationalPointsSpheres.inWindow A L T v) (√(SharpDistanceProfilesRationalPointsSpheres.height v * T) * dist (↑x) (SharpDistanceProfilesRationalPointsSpheres.direction v)) / √(SharpDistanceProfilesRationalPointsSpheres.height v * T)) (SharpDistanceProfilesRationalPointsSpheres.model A L T x) ∧ 0 ≤ (SharpDistanceProfilesRationalPointsSpheres.nearest A L T x).toReal - SharpDistanceProfilesRationalPointsSpheres.model A L T x ∧ (SharpDistanceProfilesRationalPointsSpheres.nearest A L T x).toReal - SharpDistanceProfilesRationalPointsSpheres.model A L T x ≤ C / T) ∧ ∃ (peak : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) → ℝ) (P : ℝ), (∀ (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)), IsGreatest (SharpDistanceProfilesRationalPointsSpheres.profile (SharpDistanceProfilesRationalPointsSpheres.spectrum A v) (L / T) (SharpDistanceProfilesRationalPointsSpheres.inWindow A L T v) '' Set.Ici 0) (peak v)) ∧ IsGreatest (Set.range fun (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)) => peak v / √(SharpDistanceProfilesRationalPointsSpheres.height v)) P ∧ |(SharpDistanceProfilesRationalPointsSpheres.covering A L T).toReal - P / √T| ≤ C / T) ∧\n                              (∀ α ∈ Set.Icc 0 ρ, ∃ (c : ℝ), 0 < c ∧ ∀ (X : ℝ), ∃ (T : ℝ), X ≤ T ∧ 0 < T ∧ ∃ (x : ↑(Metric.sphere 0 1)), c / T ≤ (SharpDistanceProfilesRationalPointsSpheres.nearest A (α * T) T x).toReal - SharpDistanceProfilesRationalPointsSpheres.model A (α * T) T x) ∧\n                                (∃ (C : ℝ), 0 < C ∧ ∀ᶠ (T : ℝ) in Filter.atTop, ∀ L ∈ Set.Icc 0 (ρ * T), ∀ (t : ℝ), 1 ≤ t → |SharpDistanceProfilesRationalPointsSpheres.tail A L T t - SharpDistanceProfilesRationalPointsSpheres.tailSum A L T t| ≤ C / t ^ (d + 1)) ∧\n                                  (∀ (ε : ℝ), 0 < ε → ∃ (R : ℝ), 1 ≤ R ∧ ∀ (T t : ℝ), R ≤ t → R * t ^ 2 ≤ T → ∀ L ∈ Set.Icc 0 (ρ * T), |t ^ d * SharpDistanceProfilesRationalPointsSpheres.tail A L T t - SharpDistanceProfilesRationalPointsSpheres.tailK A (L / T) (ENNReal.ofReal (L * t ^ 2 / T))| < ε) ∧\n                                    (∃ (θ : ℝ), IsLeast (SharpDistanceProfilesRationalPointsSpheres.ratios A) θ ∧ 0 < θ ∧ θ < 1 ∧ (∀ α ∈ Set.Ioc 0 θ, SharpDistanceProfilesRationalPointsSpheres.fixedK A α = SharpDistanceProfilesRationalPointsSpheres.fixedK A θ) ∧ StrictMonoOn (SharpDistanceProfilesRationalPointsSpheres.fixedK A) (Set.Ico θ 1) ∧ Filter.Tendsto (SharpDistanceProfilesRationalPointsSpheres.fixedK A) (nhdsWithin 1 (Set.Iio 1)) Filter.atTop ∧ ∀ α ∈ Set.Ioo 0 1, SharpDistanceProfilesRationalPointsSpheres.fixedK A 0 < SharpDistanceProfilesRationalPointsSpheres.fixedK A α) ∧\n                                      (have invariant := fun (μ : MeasureTheory.Measure (Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N))) => MeasureTheory.IsProbabilityMeasure μ ∧ ∀ (a : ↑(SharpDistanceProfilesRationalPointsSpheres.motions d)) (E : Set (Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N))), MeasurableSet E → MeasurableSet (SharpDistanceProfilesRationalPointsSpheres.pullEvent a E) ∧ μ (SharpDistanceProfilesRationalPointsSpheres.pullEvent a E) = μ E;\n                                        (∃ (μ : MeasureTheory.Measure (Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N))), invariant μ) ∧\n                                          ∀ (μ : MeasureTheory.Measure (Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N))),\n                                            invariant μ →\n                                              ∀ α ∈ Set.Ico 0 1,\n                                                (∀ (g : ↑(SharpDistanceProfilesRationalPointsSpheres.motions d)), SharpDistanceProfilesRationalPointsSpheres.limitY A α ⟦g⟧ = SharpDistanceProfilesRationalPointsSpheres.limitAt A α g) ∧\n                                                  Measurable (SharpDistanceProfilesRationalPointsSpheres.limitY A α) ∧\n                                                    (∀ᵐ (q : Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N)) ∂μ, SharpDistanceProfilesRationalPointsSpheres.limitY A α q < ⊤) ∧\n                                                      (∀ᶠ (T : ℝ) in Filter.atTop, (∀ (x : ↑(Metric.sphere 0 1)), SharpDistanceProfilesRationalPointsSpheres.nearest A (α * T) T x < ⊤) ∧ Measurable (SharpDistanceProfilesRationalPointsSpheres.nearest A (α * T) T) ∧ ∀ (p : ℝ), 0 < p → MeasureTheory.Integrable (fun (x : ↑(Metric.sphere 0 1)) => (T * (SharpDistanceProfilesRationalPointsSpheres.nearest A (α * T) T x).toReal) ^ p) (SharpDistanceProfilesRationalPointsSpheres.sigma d)) ∧\n                                                        (∀ (t : ℝ), 0 ≤ t → Filter.Tendsto (fun (T : ℝ) => SharpDistanceProfilesRationalPointsSpheres.tail A (α * T) T t) Filter.atTop (nhds (μ.real {q : Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N) | ENNReal.ofReal t < SharpDistanceProfilesRationalPointsSpheres.limitY A α q}))) ∧\n                                                          (∀ p ∈ Set.Ioo 0 ↑d, MeasureTheory.Integrable (fun (q : Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N)) => (SharpDistanceProfilesRationalPointsSpheres.limitY A α q).toReal ^ p) μ ∧ Filter.Tendsto (SharpDistanceProfilesRationalPointsSpheres.moment A α p) Filter.atTop (nhds (∫ (q : Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N)), (SharpDistanceProfilesRationalPointsSpheres.limitY A α q).toReal ^ p ∂μ))) ∧\n                                                            (∃ (C : ℝ), Filter.Tendsto (fun (T : ℝ) => SharpDistanceProfilesRationalPointsSpheres.moment A α (↑d) T - ↑d * SharpDistanceProfilesRationalPointsSpheres.fixedK A α / 2 * Real.log T) Filter.atTop (nhds C)) ∧\n                                                              ∀ (p : ℝ),\n                                                                ↑d < p →\n                                                                  have B := ∑' (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive d)), SharpDistanceProfilesRationalPointsSpheres.weight A α p v;\n                                                                  have main := fun (T : ℝ) => T ^ ((p - ↑d) / 2) * B;\n                                                                  Summable (SharpDistanceProfilesRationalPointsSpheres.weight A α p) ∧ 0 < B ∧ Filter.Tendsto (fun (T : ℝ) => SharpDistanceProfilesRationalPointsSpheres.moment A α p T / main T) Filter.atTop (nhds 1) ∧ (p < ↑d + 1 → ∃ (C : ℝ), Filter.Tendsto (fun (T : ℝ) => SharpDistanceProfilesRationalPointsSpheres.moment A α p T - main T) Filter.atTop (nhds C))) ∧\n                                        Summable SharpDistanceProfilesRationalPointsSpheres.catalanTerm ∧\n                                          have G := ∑' (l : ℕ), SharpDistanceProfilesRationalPointsSpheres.catalanTerm l;\n                                          0 < G ∧\n                                            SharpDistanceProfilesRationalPointsSpheres.fixedK (SharpDistanceProfilesRationalPointsSpheres.legClasses 3) 0 = 11 / (32 * G) ∧\n                                              ∀ (j : ℕ),\n                                                3 ≤ j →\n                                                  have B := SharpDistanceProfilesRationalPointsSpheres.legClasses j;\n                                                  have q := 2 ^ (j - 2);\n                                                  (∃ (w : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive 2)), SharpDistanceProfilesRationalPointsSpheres.allowed B w) ∧ (∀ (v : ↑(SharpDistanceProfilesRationalPointsSpheres.primitive 2)), (∃ (i : Fin 3) (k : Fin 3), i ≠ k ∧ ∀ (l : Fin 3), Even (↑v l.castSucc) ↔ l = i ∨ l = k) ∧ ∀ (i k : Fin 3), i ≠ k → Even (↑v i.castSucc) → Even (↑v k.castSucc) → ∀ (e u : ℕ), 0 < u → Odd u → (2 ^ e * u ∈ SharpDistanceProfilesRationalPointsSpheres.spectrum B v ↔ (∃ (a : ℤ) (b : ℤ), ↑u = a ^ 2 + b ^ 2) ∧ SharpDistanceProfilesRationalPointsSpheres.legTest j e ↑(↑v i.castSucc) ↑(↑v k.castSucc))) ∧ IsLeast (SharpDistanceProfilesRationalPointsSpheres.ratios B) (1 / 2) ∧ SharpDistanceProfilesRationalPointsSpheres.fixedK B 0 = (1 + 1 / q - 1 / (2 * q ^ 2)) / (4 * G) ∧ (∀ α ∈ Set.Ioc 0 (1 / 2), SharpDistanceProfilesRationalPointsSpheres.fixedK B α = 1 / (2 * G)) ∧ SharpDistanceProfilesRationalPointsSpheres.poles.ncard = 6 ∧ ∀ᶠ (T : ℝ) in Filter.atTop, ∃ (H : ℕ), IsGreatest (SharpDistanceProfilesRationalPointsSpheres.polarHeights j T) H ∧ ∀ L ∈ Set.Icc 0 (ρ * T), SharpDistanceProfilesRationalPointsSpheres.covering B L T = ENNReal.ofReal √(2 / ↑H) ∧ ∀ (x : ↑(Metric.sphere 0 1)), SharpDistanceProfilesRationalPointsSpheres.nearest B L T x = SharpDistanceProfilesRationalPointsSpheres.covering B L T ↔ x ∈ SharpDistanceProfilesRationalPointsSpheres.poles",
+      "statement_sha256": "aa8c105e94e9b5481ee1994ffcad10b992313ea6fb7dee1d0b94c179c7d4ccc4",
+      "statement_typed": "∀ (d N : ℕ),\n  1 ≤ d →\n    1 ≤ N →\n      ∀ (A : Set (Fin (d + 2) → ZMod N)),\n        (A.Nonempty ∧ ∃ (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)), SharpDistanceProfilesRationalPointsSpheres.allowed A v) →\n          ∀ (ρ : ℝ),\n            0 < ρ →\n              ρ < 1 →\n                (Set.range (SharpDistanceProfilesRationalPointsSpheres.orbit N)).Finite ∧\n                  (∀ (X : ℝ), {v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type) | SharpDistanceProfilesRationalPointsSpheres.height v ≤ X}.Finite) ∧\n                    (∀ i ∈ Set.range (SharpDistanceProfilesRationalPointsSpheres.orbit N), Filter.Tendsto (SharpDistanceProfilesRationalPointsSpheres.scaledCount i) Filter.atTop (nhds (SharpDistanceProfilesRationalPointsSpheres.density i)) ∧ 0 < SharpDistanceProfilesRationalPointsSpheres.density i) ∧\n                      (∀ (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)), (SharpDistanceProfilesRationalPointsSpheres.spectrum A v).Infinite ∧ ∀ w ∈ SharpDistanceProfilesRationalPointsSpheres.orbit N v, (SharpDistanceProfilesRationalPointsSpheres.allowed A w ↔ SharpDistanceProfilesRationalPointsSpheres.allowed A v) ∧ SharpDistanceProfilesRationalPointsSpheres.spectrum A w = SharpDistanceProfilesRationalPointsSpheres.spectrum A v) ∧\n                        MeasureTheory.IsProbabilityMeasure (SharpDistanceProfilesRationalPointsSpheres.sigma d) ∧\n                          (∀ (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)), ∀ β ∈ Set.Ico 0 1, (∀ (e : Prop), (∀ (s : ℝ), 0 ≤ s → MeasureTheory.IntegrableOn (fun (r : ℝ) => r ^ (d - 1)) {r : ℝ | 0 ≤ r ∧ s < SharpDistanceProfilesRationalPointsSpheres.profile (SharpDistanceProfilesRationalPointsSpheres.spectrum A v) β e r} MeasureTheory.volume) ∧ ∀ (p : ℝ), 0 < p → MeasureTheory.IntegrableOn (fun (r : ℝ) => r ^ (d - 1) * SharpDistanceProfilesRationalPointsSpheres.profile (SharpDistanceProfilesRationalPointsSpheres.spectrum A v) β e r ^ p) (Set.Ici 0) MeasureTheory.volume) ∧ ∀ (lam : ENNReal), MeasureTheory.IntegrableOn (SharpDistanceProfilesRationalPointsSpheres.kernelTerm A β lam v) (Set.Ici 0) MeasureTheory.volume) ∧\n                            (∃ (C : ℝ), 0 < C ∧ ∀ᶠ (T : ℝ) in Filter.atTop, 0 < T ∧ ∀ L ∈ Set.Icc 0 (ρ * T), SharpDistanceProfilesRationalPointsSpheres.covering A L T < ⊤ ∧ (∀ (x : (↑(Metric.sphere 0 1) : Type)), SharpDistanceProfilesRationalPointsSpheres.nearest A L T x < ⊤ ∧ IsLUB (Set.range fun (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) => SharpDistanceProfilesRationalPointsSpheres.profile (SharpDistanceProfilesRationalPointsSpheres.spectrum A v) (L / T) (SharpDistanceProfilesRationalPointsSpheres.inWindow A L T v) (√(SharpDistanceProfilesRationalPointsSpheres.height v * T) * dist (↑x : EuclideanSpace ℝ (Fin (d + 1))) (SharpDistanceProfilesRationalPointsSpheres.direction v)) / √(SharpDistanceProfilesRationalPointsSpheres.height v * T)) (SharpDistanceProfilesRationalPointsSpheres.model A L T x) ∧ 0 ≤ (SharpDistanceProfilesRationalPointsSpheres.nearest A L T x).toReal - SharpDistanceProfilesRationalPointsSpheres.model A L T x ∧ (SharpDistanceProfilesRationalPointsSpheres.nearest A L T x).toReal - SharpDistanceProfilesRationalPointsSpheres.model A L T x ≤ C / T) ∧ ∃ (peak : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type) → ℝ) (P : ℝ), (∀ (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)), IsGreatest (SharpDistanceProfilesRationalPointsSpheres.profile (SharpDistanceProfilesRationalPointsSpheres.spectrum A v) (L / T) (SharpDistanceProfilesRationalPointsSpheres.inWindow A L T v) '' Set.Ici 0) (peak v)) ∧ IsGreatest (Set.range fun (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)) => peak v / √(SharpDistanceProfilesRationalPointsSpheres.height v)) P ∧ |(SharpDistanceProfilesRationalPointsSpheres.covering A L T).toReal - P / √T| ≤ C / T) ∧\n                              (∀ α ∈ Set.Icc 0 ρ, ∃ (c : ℝ), 0 < c ∧ ∀ (X : ℝ), ∃ (T : ℝ), X ≤ T ∧ 0 < T ∧ ∃ (x : (↑(Metric.sphere 0 1) : Type)), c / T ≤ (SharpDistanceProfilesRationalPointsSpheres.nearest A (α * T) T x).toReal - SharpDistanceProfilesRationalPointsSpheres.model A (α * T) T x) ∧\n                                (∃ (C : ℝ), 0 < C ∧ ∀ᶠ (T : ℝ) in Filter.atTop, ∀ L ∈ Set.Icc 0 (ρ * T), ∀ (t : ℝ), 1 ≤ t → |SharpDistanceProfilesRationalPointsSpheres.tail A L T t - SharpDistanceProfilesRationalPointsSpheres.tailSum A L T t| ≤ C / t ^ (d + 1)) ∧\n                                  (∀ (ε : ℝ), 0 < ε → ∃ (R : ℝ), 1 ≤ R ∧ ∀ (T t : ℝ), R ≤ t → R * t ^ 2 ≤ T → ∀ L ∈ Set.Icc 0 (ρ * T), |t ^ d * SharpDistanceProfilesRationalPointsSpheres.tail A L T t - SharpDistanceProfilesRationalPointsSpheres.tailK A (L / T) (ENNReal.ofReal (L * t ^ 2 / T))| < ε) ∧\n                                    (∃ (θ : ℝ), IsLeast (SharpDistanceProfilesRationalPointsSpheres.ratios A) θ ∧ 0 < θ ∧ θ < 1 ∧ (∀ α ∈ Set.Ioc 0 θ, SharpDistanceProfilesRationalPointsSpheres.fixedK A α = SharpDistanceProfilesRationalPointsSpheres.fixedK A θ) ∧ StrictMonoOn (SharpDistanceProfilesRationalPointsSpheres.fixedK A) (Set.Ico θ 1) ∧ Filter.Tendsto (SharpDistanceProfilesRationalPointsSpheres.fixedK A) (nhdsWithin 1 (Set.Iio 1)) Filter.atTop ∧ ∀ α ∈ Set.Ioo 0 1, SharpDistanceProfilesRationalPointsSpheres.fixedK A 0 < SharpDistanceProfilesRationalPointsSpheres.fixedK A α) ∧\n                                      (have invariant := fun (μ : MeasureTheory.Measure (Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N))) => MeasureTheory.IsProbabilityMeasure μ ∧ ∀ (a : (↑(SharpDistanceProfilesRationalPointsSpheres.motions d) : Type)) (E : Set (Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N))), MeasurableSet E → MeasurableSet (SharpDistanceProfilesRationalPointsSpheres.pullEvent a E) ∧ (μ : Set (Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N)) → ENNReal) (SharpDistanceProfilesRationalPointsSpheres.pullEvent a E) = (μ : Set (Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N)) → ENNReal) E;\n                                        (∃ (μ : MeasureTheory.Measure (Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N))), invariant μ) ∧\n                                          ∀ (μ : MeasureTheory.Measure (Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N))),\n                                            invariant μ →\n                                              ∀ α ∈ Set.Ico 0 1,\n                                                (∀ (g : (↑(SharpDistanceProfilesRationalPointsSpheres.motions d) : Type)), SharpDistanceProfilesRationalPointsSpheres.limitY A α ⟦g⟧ = SharpDistanceProfilesRationalPointsSpheres.limitAt A α g) ∧\n                                                  Measurable (SharpDistanceProfilesRationalPointsSpheres.limitY A α) ∧\n                                                    (∀ᵐ (q : Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N)) ∂μ, SharpDistanceProfilesRationalPointsSpheres.limitY A α q < ⊤) ∧\n                                                      (∀ᶠ (T : ℝ) in Filter.atTop, (∀ (x : (↑(Metric.sphere 0 1) : Type)), SharpDistanceProfilesRationalPointsSpheres.nearest A (α * T) T x < ⊤) ∧ Measurable (SharpDistanceProfilesRationalPointsSpheres.nearest A (α * T) T) ∧ ∀ (p : ℝ), 0 < p → MeasureTheory.Integrable (fun (x : (↑(Metric.sphere 0 1) : Type)) => (T * (SharpDistanceProfilesRationalPointsSpheres.nearest A (α * T) T x).toReal) ^ p) (SharpDistanceProfilesRationalPointsSpheres.sigma d)) ∧\n                                                        (∀ (t : ℝ), 0 ≤ t → Filter.Tendsto (fun (T : ℝ) => SharpDistanceProfilesRationalPointsSpheres.tail A (α * T) T t) Filter.atTop (nhds (μ.real {q : Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N) | ENNReal.ofReal t < SharpDistanceProfilesRationalPointsSpheres.limitY A α q}))) ∧\n                                                          (∀ p ∈ Set.Ioo 0 (↑d : ℝ), MeasureTheory.Integrable (fun (q : Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N)) => (SharpDistanceProfilesRationalPointsSpheres.limitY A α q).toReal ^ p) μ ∧ Filter.Tendsto (SharpDistanceProfilesRationalPointsSpheres.moment A α p) Filter.atTop (nhds (∫ (q : Quotient (SharpDistanceProfilesRationalPointsSpheres.cosetRel d N)), (SharpDistanceProfilesRationalPointsSpheres.limitY A α q).toReal ^ p ∂μ))) ∧\n                                                            (∃ (C : ℝ), Filter.Tendsto (fun (T : ℝ) => SharpDistanceProfilesRationalPointsSpheres.moment A α (↑d : ℝ) T - (↑d : ℝ) * SharpDistanceProfilesRationalPointsSpheres.fixedK A α / 2 * Real.log T) Filter.atTop (nhds C)) ∧\n                                                              ∀ (p : ℝ),\n                                                                (↑d : ℝ) < p →\n                                                                  have B := ∑' (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive d) : Type)), SharpDistanceProfilesRationalPointsSpheres.weight A α p v;\n                                                                  have main := fun (T : ℝ) => T ^ ((p - (↑d : ℝ)) / 2) * B;\n                                                                  Summable (SharpDistanceProfilesRationalPointsSpheres.weight A α p) ∧ 0 < B ∧ Filter.Tendsto (fun (T : ℝ) => SharpDistanceProfilesRationalPointsSpheres.moment A α p T / main T) Filter.atTop (nhds 1) ∧ (p < (↑d : ℝ) + 1 → ∃ (C : ℝ), Filter.Tendsto (fun (T : ℝ) => SharpDistanceProfilesRationalPointsSpheres.moment A α p T - main T) Filter.atTop (nhds C))) ∧\n                                        Summable SharpDistanceProfilesRationalPointsSpheres.catalanTerm ∧\n                                          have G := ∑' (l : ℕ), SharpDistanceProfilesRationalPointsSpheres.catalanTerm l;\n                                          0 < G ∧\n                                            SharpDistanceProfilesRationalPointsSpheres.fixedK (SharpDistanceProfilesRationalPointsSpheres.legClasses 3) 0 = 11 / (32 * G) ∧\n                                              ∀ (j : ℕ),\n                                                3 ≤ j →\n                                                  have B := SharpDistanceProfilesRationalPointsSpheres.legClasses j;\n                                                  have q := 2 ^ (j - 2);\n                                                  (∃ (w : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive 2) : Type)), SharpDistanceProfilesRationalPointsSpheres.allowed B w) ∧ (∀ (v : (↑(SharpDistanceProfilesRationalPointsSpheres.primitive 2) : Type)), (∃ (i : Fin 3) (k : Fin 3), i ≠ k ∧ ∀ (l : Fin 3), Even ((↑v : Fin (2 + 2) → ℤ) l.castSucc) ↔ l = i ∨ l = k) ∧ ∀ (i k : Fin 3), i ≠ k → Even ((↑v : Fin (2 + 2) → ℤ) i.castSucc) → Even ((↑v : Fin (2 + 2) → ℤ) k.castSucc) → ∀ (e u : ℕ), 0 < u → Odd u → (2 ^ e * u ∈ SharpDistanceProfilesRationalPointsSpheres.spectrum B v ↔ (∃ (a : ℤ) (b : ℤ), (↑u : ℤ) = a ^ 2 + b ^ 2) ∧ SharpDistanceProfilesRationalPointsSpheres.legTest j e (↑((↑v : Fin (2 + 2) → ℤ) i.castSucc) : ZMod (2 ^ j)) (↑((↑v : Fin (2 + 2) → ℤ) k.castSucc) : ZMod (2 ^ j)))) ∧ IsLeast (SharpDistanceProfilesRationalPointsSpheres.ratios B) (1 / 2) ∧ SharpDistanceProfilesRationalPointsSpheres.fixedK B 0 = (1 + 1 / q - 1 / (2 * q ^ 2)) / (4 * G) ∧ (∀ α ∈ Set.Ioc 0 (1 / 2), SharpDistanceProfilesRationalPointsSpheres.fixedK B α = 1 / (2 * G)) ∧ SharpDistanceProfilesRationalPointsSpheres.poles.ncard = 6 ∧ ∀ᶠ (T : ℝ) in Filter.atTop, ∃ (H : ℕ), IsGreatest (SharpDistanceProfilesRationalPointsSpheres.polarHeights j T) H ∧ ∀ L ∈ Set.Icc 0 (ρ * T), SharpDistanceProfilesRationalPointsSpheres.covering B L T = ENNReal.ofReal √(2 / (↑H : ℝ)) ∧ ∀ (x : (↑(Metric.sphere 0 1) : Type)), SharpDistanceProfilesRationalPointsSpheres.nearest B L T x = SharpDistanceProfilesRationalPointsSpheres.covering B L T ↔ x ∈ SharpDistanceProfilesRationalPointsSpheres.poles"
+    }
+  ]
+}

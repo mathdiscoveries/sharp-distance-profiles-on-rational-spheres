@@ -1,0 +1,1296 @@
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.allowed_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.allowed_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.axis_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.backward_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.backward_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.catalanTerm_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.catalanTerm_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.chartScale_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.chartScale_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.consecutive_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.consecutive_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.cosetRel_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.cosetRel_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.covering_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.covering_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.density_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.density_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.direction_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.direction_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.fixedK_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.fixedK_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.forward_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.forward_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.frozenSum_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.frozenSum_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.future_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.future_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.gamma_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.gamma_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.height_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.height_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.hopf_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.hopf_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.inWindow_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.inWindow_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.kappa_eq_surface_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.kappa_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.kappa_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.kernelTerm_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.kernelTerm_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.legClasses_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.legClasses_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.legIndicator_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.legIndicator_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.legTest_five' depends on axioms: [propext, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.legTest_four' depends on axioms: [propext, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.legTest_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.legTest_positive' depends on axioms: [propext, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.limitAt_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.limitAt_north' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.limitAt_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.limitY_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.limitY_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.logSection_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.logSection_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.lorentz_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.lorentz_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.model_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.model_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.moment_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.moment_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.motions_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.motions_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.moved_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.moved_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.moving_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.moving_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.nearest_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.nearest_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.nearest_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.normShell_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.normShell_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.orbit_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.orbit_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.pairing_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.pairing_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.polarHeights_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.polarHeights_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.poles_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.poles_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.primitive_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.primitive_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.profile_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.profile_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.profile_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.pullEvent_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.pullEvent_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.radialMoment_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.radialMoment_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.radialVolume_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.radialVolume_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.radialVolume_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.radial_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.radial_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.ratios_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.ratios_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.rayEvent_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.rayEvent_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.rayImage_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.rayImage_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.scaledCount_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.scaledCount_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.sharp_distance_profiles_rational_spheres_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.sigma_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.sigma_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.spectrum_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.spectrum_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.spectrum_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.tailK_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.tailK_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.tailSum_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.tailSum_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.tail_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.tail_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.weight_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.Sanity.weight_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.action_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.adapted_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.additive_of_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.affine_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.align_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.aligned_sufficiency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.allowed_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.allowed_even_legs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.allowed_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.allowed_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.approximate_packing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.average_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.average_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.average_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.average_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.averaged_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.avoid_leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.avoidance_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.axial_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.axial_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.axial_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.axial_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.axis_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.axis_determined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.axis_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.axis_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.ball_four_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.ball_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.ball_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.band_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.binary_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.binary_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.binary_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.binary_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.binary_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.binary_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.binary_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.binary_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.binary_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.binary_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.bit_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.boost_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.boost_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.bounded_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.bounded_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.bounded_gram_entries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.bounded_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.bounded_isotropic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.box_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.buffer_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.buffer_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.cap_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.cap_area_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.cap_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.cap_count_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.cap_squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.cap_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.cast_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.catalan_character' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.catalan_odd_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.catalan_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.catalan_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.catalan_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.center_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.centered_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.centered_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.character_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.chart_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.chart_count_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.chart_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.chart_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.chord_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.chord_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.chord_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.chord_le_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.chord_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.chord_slope_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.closest_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.coefficient_transition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.common_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.common_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.common_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.competing_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.conjugate_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.conjugate_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.conjugate_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.continuous_layers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.contracting_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.contracting_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.coord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.coordinate_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.coset_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.coset_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.coset_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.coset_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.count_and_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.count_borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.count_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.count_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.count_end_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.count_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.count_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.count_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.count_mean_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.count_of_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.count_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.counts_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.covering_attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.covering_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.covering_from_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.covering_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.critical_of_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.critical_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.cross_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.deficit_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.deficit_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.deviation_identities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.deviation_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.dilation_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.dilation_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.dilation_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.dilation_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.dilation_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.dilation_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.dilation_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.dilation_recurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.direction_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.direction_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.direction_spacing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.direction_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.discrete_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.divisible_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.double_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.end_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.end_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.end_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.endpoint_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.equal_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.equal_column_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.equal_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.equal_sphere_caps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.even_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.even_square_mod8' depends on axioms: [propext, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.event_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.event_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.exact_count_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.exchange_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.extract_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.faces_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.finite_grams' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.finite_integral_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.finite_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.finite_of_tail_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.finite_orbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.finite_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.finite_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.finite_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.finite_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.first_legs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.first_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.first_meridian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.first_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.first_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.fixed_above_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.fixed_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.fixed_orbit_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.fixed_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.fixed_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.fixed_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.fixes_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.flat_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.flip_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.forbidden_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.form_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.form_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.form_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.form_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.form_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.form_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.form_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.form_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.four_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.frame_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.frame_det_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.frame_isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.frame_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.framed_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.framed_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.frozen_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.frozen_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.frozen_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.frozen_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.frozen_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.frozen_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.future_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.future_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.gamma_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.gamma_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.gamma_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.gamma_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.gamma_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.gamma_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.gamma_of_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.gamma_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.gap_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.gap_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.gaussian_mass_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.gaussian_pair_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.gaussian_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.gaussian_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.generate_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.global_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.haar_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.haar_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.haar_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.half_integer_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.half_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.half_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.halve_leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.height_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.height_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.height_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.height_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.height_quadrature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.height_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.high_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.hit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.hopf_divisor' depends on axioms: [propext, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.hopf_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.hopf_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.hopf_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.hopf_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.hopf_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.ht_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.ht_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.identify_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.image_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.image_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.inert_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.initial_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.initial_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.integer_gap_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.integer_gap_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.integer_gap_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.integrable_of_strict_tails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.integrable_ray_of_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.integral_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.integral_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.integral_of_strict_tails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.integral_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.integrated_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.integrated_signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.intermediate_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.invariant_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.invariant_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.inverse_image_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.kappa_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.kappa_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.kernel_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.large_polar_heights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.large_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.large_tail_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.last_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.lattice_indicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.law_of_open_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.law_of_spherical_averages' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.layer_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.layer_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.layer_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.layer_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.layer_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.layer_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.left_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.legIndicator_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.leg_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.leg_permission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.legs_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.level_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.level_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.lift_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.lift_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.lift_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.light_boosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.light_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.light_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.light_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.light_projections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.light_subgroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.limitAt_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.limitAt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.limitAt_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.limitY_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.limitY_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.limit_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.limit_finite_of_tails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.limit_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.line_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.local_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.localize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.logSection_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.logSection_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.log_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.log_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.log_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.log_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.logarithmic_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.low_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.lower_open_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.marked_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.marked_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.match_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.matched_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.matched_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.mautner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.maximum_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.mean_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.mean_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.measurable_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.measurable_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.measurable_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.mem_normShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.meridian_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.meridian_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.meridian_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.minus_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.minus_future' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.minus_translations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.mirror_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.mixing_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.model_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.model_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.model_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.model_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.moment_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.moments_of_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.motion_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.motion_adjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.motion_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.motion_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.motion_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.motion_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.motion_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.motion_unimodular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.motions_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.move_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.move_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.moved_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.moved_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.moving_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.moving_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.moving_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.moving_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.moving_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.nearest_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.nearest_le_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.nearest_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.necessary_leg_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.no_finite_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.noncritical_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.norm_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.normalize_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.normalized_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.normalized_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.null_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.null_height_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.null_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.odd_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.odd_square_mod8' depends on axioms: [propext, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.one_leg_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.opposite_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.opposite_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_approximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_cap_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_cap_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_density_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_hit_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_hit_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_logarithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_spectra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orbit_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orient_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orient_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.orthogonal_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.overlapping_intervals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.pair_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.pair_subtraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.pair_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.pairing_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.pairing_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.pairing_necessity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.pairing_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.pairing_odd_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.permission_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.plateau_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.plus_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.plus_future' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.plus_translations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.polar_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.polar_competitor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.polar_covering_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.polar_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.polar_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.polar_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.polar_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.polar_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.pole_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.positive_from_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.positive_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.power_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.power_tail_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.preserve_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.prime_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.prime_divisors_inter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.prime_divisors_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.product_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.profile_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.profile_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.profile_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.profile_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.profile_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.profile_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.profile_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.profile_integrals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.profile_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.profile_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.profile_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.profiles_of_counts_and_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.project_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.projection_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.proportional_rays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.pull_ray_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.quadratic_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.quotient_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.quotient_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.quotient_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.quotient_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.quotient_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.radialMoment_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.radialVolume_vanish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.radial_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.radial_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.radial_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.radial_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.radial_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.radial_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.radial_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.radial_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.radial_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.radial_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.radius_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.ratio_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.ratio_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.ray_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.ray_event_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.ray_event_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.ray_future' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.ray_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.real_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.realize_polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.rectangle_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.reduced_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.regular_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.remove_dilations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.reorder_legs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.reorder_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.rescale_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.rescaled_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.right_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.root_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.root_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.root_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.rotating_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.rotation_adjustment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.rotation_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.rotation_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.rotation_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.rotation_subgroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.rotation_tube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.rotations_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.round_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.same_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.scaled_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.scaled_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.scaled_error_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.scaled_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.scaled_meridian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.scaled_power_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.scaled_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.scaled_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.section_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.section_by_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.section_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.section_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.section_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.sector_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.sector_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.sector_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.sector_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.sector_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.separated_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.shear_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.shear_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.shear_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.shell_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.shell_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.shell_convolution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.shell_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.shell_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.shell_pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.shell_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.shifted_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.short_alternative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.short_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.short_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.sideways' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.sigma_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.sigma_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.signed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.signed_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.signed_reflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.simultaneous_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.six_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.slice_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.slope_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.slope_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.slope_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.slope_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.small_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.small_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.small_caps_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.small_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.small_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.small_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.spatial_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.spectrum_infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.spectrum_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.spectrum_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.spectrum_representatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.spectrum_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.sphere_approximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.sphere_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.sphere_rotations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.split_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.split_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.split_leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.split_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.square_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.square_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.square_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.square_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.stabilizer_backward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.stabilizer_enlargement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.straighten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.strict_power_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.subcritical_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.supercritical_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.supercritical_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.superlevel_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.supported_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.swap_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.tail_as_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.tail_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.tail_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.tail_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.tail_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.tail_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.tail_sum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.tail_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.tail_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.test_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.thick_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.thick_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.thick_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.thick_representatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.third_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.three_legs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.three_squares_divide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.time_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.time_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.time_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.time_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.time_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.time_neighborhood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.time_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.time_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.time_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.time_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.total_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.transfer_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.transitive_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translate_allowed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_cap_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_cap_hit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_count_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_spacing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_sphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translated_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.translation_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.transverse_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.transverse_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.transverse_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.transverse_rigidity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.transverse_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.triple_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.triple_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.truncated_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.truncation_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.two_leg_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.undo_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.uniform_balls_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.uniform_balls_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.uniform_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.uniform_lower_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.uniform_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.uniform_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.uniform_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.union_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.unique_short_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.unit_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.unit_coefficient' depends on axioms: [propext]
+'SharpDistanceProfilesRationalPointsSpheres.unit_height_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.unit_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.unit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.unrestricted_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.upper_from_layers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.upper_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.valuation_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.vanishing_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.volume_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.volume_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.volume_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.weak_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.weak_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.weighted_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.weighted_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.window_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.window_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpDistanceProfilesRationalPointsSpheres.windows_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]

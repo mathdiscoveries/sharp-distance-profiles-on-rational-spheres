@@ -1,0 +1,255 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "sources_sha256": "26e89eb6d976c9d3d9bd3b24522c6bacaeb19fc65b72935eb708258daf2fb073",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 782,
+    "compared_theorems": 1,
+    "supporting": 781,
+    "note": "SharpDistanceProfilesRationalPointsSpheres/Verify.lean runs #print axioms on 782 declarations: the library theorem that proves the statement compared in Challenge.lean and 781 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit. A declaration without its own query is not claimed to be queried. compared_theorems counts the statement compared between Challenge.lean and the library, and supporting counts the remaining queries."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "informal_statement": "The orbit set is finite, all $c_i$ exist and are positive, and the lists above are infinite. Fix $0<\\rho<1$. The following estimates for real $T\\to\\infty$ hold uniformly for $0\\le L\\le\\rho T$, with constants allowed to depend on $d,N,A,\\rho$. [Theorem context: The joint assertion in sources/target.md, including the preliminary orbit assertion and Parts 1 through 4.]",
+      "lean_theorem": "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres",
+      "lean_statement_sha256": "aa8c105e94e9b5481ee1994ffcad10b992313ea6fb7dee1d0b94c179c7d4ccc4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpDistanceProfilesRationalPointsSpheres.Sanity.sharp_distance_profiles_rational_spheres_nonvacuous",
+      "justification": "The first group of clauses gives finiteness of the set of orbits, convergence of SharpDistanceProfilesRationalPointsSpheres.scaledCount to SharpDistanceProfilesRationalPointsSpheres.density with a positive limit on every orbit, and an infinite SharpDistanceProfilesRationalPointsSpheres.spectrum at every center. It also gives finite height sections, invariance of permission and pairings along each orbit, and integrability of the radial integrals. The number ρ is fixed with 0 < ρ < 1 before every estimate, each constant is chosen after d, N, A and ρ, and the windows are all real L in [0, ρT]. Nonemptiness of A in the hypothesis follows from the existence of an allowed vector and adds nothing."
+    },
+    {
+      "id": "C2",
+      "informal_statement": "1. On $S^d$ one has $0\\le D_{L,T}-M_{L,T}\\le C/T$. For each fixed $0\\le\\alpha\\le\\rho$ the uniform error at $L=\\alpha T$ is not $o(T^{-1})$. The covering radius is\n> $$\n>  T^{-1/2}\\max_{v\\in V}h_v^{-1/2}\\max_{r\\ge0} f_{v,L,T}(r)+O(T^{-1}).\n> $$. [Theorem context: The joint assertion in sources/target.md, including the preliminary orbit assertion and Parts 1 through 4.]",
+      "lean_theorem": "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres",
+      "lean_statement_sha256": "aa8c105e94e9b5481ee1994ffcad10b992313ea6fb7dee1d0b94c179c7d4ccc4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpDistanceProfilesRationalPointsSpheres.Sanity.sharp_distance_profiles_rational_spheres_nonvacuous",
+      "justification": "The statement gives one constant C, valid for all sufficiently large real T and every L in [0, ρT], with 0 ≤ D − M ≤ C/T at every point of the sphere. The real value of SharpDistanceProfilesRationalPointsSpheres.model is pinned as a least upper bound, and SharpDistanceProfilesRationalPointsSpheres.nearest and SharpDistanceProfilesRationalPointsSpheres.covering are finite there. Both maxima in the covering formula are attained (IsGreatest), with error at most C/T. For each fixed α in [0, ρ] some c > 0 has error at least c/T at some point for arbitrarily large T, which is the negation of a uniform o(1/T)."
+    },
+    {
+      "id": "C3",
+      "informal_statement": "2. Uniformly for $t\\ge1$,\n> $$\n>  \\sigma\\{TD_{L,T}>t\\}=\n>  \\sum_{h_v\\le T}(h_vT)^{-d/2}V_{v,L,T}(t\\sqrt{h_v/T})+O(t^{-d-1}).\n> $$\n> For $t\\to\\infty$, $t=o(\\sqrt T)$ this is $t^{-d}(K(L/T,Lt^2/T)+o(1))$.\n> With $\\alpha_*=\\min_{i,n} b_{i,n}/b_{i,n+1}>0$, $K_\\alpha$ is constant on $(0,\\alpha_*]$, strictly increasing on $[\\alpha_*,1)$, unbounded as $\\alpha\\uparrow1$ and greater than $K_0$ for every $\\alpha>0$. [Theorem context: The joint assertion in sources/target.md, including the preliminary orbit assertion and Parts 1 through 4.]",
+      "lean_theorem": "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres",
+      "lean_statement_sha256": "aa8c105e94e9b5481ee1994ffcad10b992313ea6fb7dee1d0b94c179c7d4ccc4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpDistanceProfilesRationalPointsSpheres.Sanity.sharp_distance_profiles_rational_spheres_nonvacuous",
+      "justification": "The first display is a bound C/t^(d+1) on |SharpDistanceProfilesRationalPointsSpheres.tail − SharpDistanceProfilesRationalPointsSpheres.tailSum| for all t ≥ 1, uniformly over L in [0, ρT] and all large T. The second is stated as: for every ε > 0 there is R such that t ≥ R and T/t² ≥ R force the scaled error below ε, uniformly in L. This is the regime t → ∞, t = o(√T). The least element θ of SharpDistanceProfilesRationalPointsSpheres.ratios is attained and positive, SharpDistanceProfilesRationalPointsSpheres.fixedK is constant on (0, θ], strictly increasing on [θ, 1), tends to infinity at 1 from the left, and exceeds its value at zero for every α in (0, 1)."
+    },
+    {
+      "id": "C4",
+      "informal_statement": "3. For every fixed $0\\le\\alpha<1$, $TD_{\\alpha T,T}$ converges in law to $Y_\\alpha$, finite almost surely. For $0<p<d$ its $p$-th moment converges to $\\mathbb E Y_\\alpha^p$. At $p=d$ the moment is\n> $$\n>  (dK_\\alpha/2)\\log T+C_{\\alpha,d}+o(1).\n> $$\n> For $p>d$ the moment is asymptotic to\n> $$\n>  T^{(p-d)/2}\\sum_{v\\in V} h_v^{-(d+p)/2}\n>  J_{i(v),\\alpha,e_v^\\alpha}(p),\\qquad\n>  e_v^\\alpha=\\varepsilon_{i(v)}{\\bf1}_{\\alpha=0}.\n> $$\n> For $d<p<d+1$ the difference from this expression is $C_{\\alpha,p}+o(1)$, with finite constants in both expansions. [Theorem context: The joint assertion in sources/target.md, including the preliminary orbit assertion and Parts 1 through 4.]",
+      "lean_theorem": "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres",
+      "lean_statement_sha256": "aa8c105e94e9b5481ee1994ffcad10b992313ea6fb7dee1d0b94c179c7d4ccc4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpDistanceProfilesRationalPointsSpheres.Sanity.sharp_distance_profiles_rational_spheres_nonvacuous",
+      "justification": "An invariant probability on the quotient exists, and the clauses hold for every such probability and every α in [0, 1). SharpDistanceProfilesRationalPointsSpheres.limitY agrees with SharpDistanceProfilesRationalPointsSpheres.limitAt at every representative, is measurable and is finite almost surely. Strict tails converge at every real t ≥ 0, which gives convergence in law for nonnegative variables. The moments converge for 0 < p < d. At p = d the moment minus (d·SharpDistanceProfilesRationalPointsSpheres.fixedK/2)·log T has a finite limit. For p > d the series of SharpDistanceProfilesRationalPointsSpheres.weight terms is summable with positive sum, the ratio to the main term tends to one, and for p < d + 1 the difference has a finite limit."
+    },
+    {
+      "id": "C5",
+      "informal_statement": "4. Let $d=2$, $j\\ge3$ integral, and allow exactly the vectors having no spatial coordinate divisible by $2^j$. Denote the residues of the two even legs of $v$ by $a,b$ modulo $2^j$, and put $m=2^{j-1}$. A positive integer $n=2^e u$, $u$ odd, occurs at $v$ exactly when $u$ is a sum of two integer squares and the corresponding condition in the table holds.\n>\n> | Exponent | Condition |\n> |---|---|\n> | $e\\le 2j-4$ | none further |\n> | $e=2j-3$ | $(a,b)\\notin\\{(0,0),(m,m)\\}$ |\n> | $e=2j-2$ | $a\\ne m,\\ b\\ne m$ |\n> | $e\\ge 2j-1$ | $a\\ne0,\\ b\\ne0$ |\n>\n> Here $\\alpha_*=1/2$. For $q=2^{j-2}$ and $G=\\sum_{\\ell\\ge0}(-1)^\\ell/(2\\ell+1)^2$,\n> $$\n>  K_0=\\frac{1+1/q-1/(2q^2)}{4G},\\qquad\n>  K_\\alpha=\\frac1{2G}\\quad(0<\\alpha\\le1/2).\n> $$\n> In particular $K_0=11/(32G)$ for $j=3$. Uniformly in the indicated windows, for all sufficiently large $T$ precisely the six coordinate poles maximize distance. Their distance is $\\sqrt{2/H_j(T)}$, where $H_j(T)$ is the largest positive integer $k\\le T$ with\n> $2k-1=A_1^2+A_2^2$ for integers $A_1,A_2$ such that $2^j$ divides none of $A_1,A_2,k-1$. [Theorem context: The joint assertion in sources/target.md, including the preliminary orbit assertion and Parts 1 through 4.]",
+      "lean_theorem": "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres",
+      "lean_statement_sha256": "aa8c105e94e9b5481ee1994ffcad10b992313ea6fb7dee1d0b94c179c7d4ccc4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpDistanceProfilesRationalPointsSpheres.Sanity.sharp_distance_profiles_rational_spheres_nonvacuous",
+      "justification": "For every j ≥ 3 the statement gives exactly two even legs and tests them in either order. A number 2^e·u with u odd lies in SharpDistanceProfilesRationalPointsSpheres.spectrum exactly when u is a sum of two integer squares and SharpDistanceProfilesRationalPointsSpheres.legTest holds, whose four branches are the rows of the table. The least element of SharpDistanceProfilesRationalPointsSpheres.ratios is 1/2, both coefficient formulas and the value 11/(32G) at j = 3 are present, and G is the sum of the summable series SharpDistanceProfilesRationalPointsSpheres.catalanTerm. For all large T the greatest element H of SharpDistanceProfilesRationalPointsSpheres.polarHeights exists, the covering radius is √(2/H), and it is attained exactly on SharpDistanceProfilesRationalPointsSpheres.poles, whose cardinality is six, for all L in [0, ρT]."
+    },
+    {
+      "id": "C6",
+      "informal_statement": "The distance profile theorem approximates the nearest allowed rational point distance on every sphere with sharp uniform error of order 1/T and identifies the six coordinate poles as the only eventual maximizers under the stated power-of-two leg restrictions on the two-sphere. [Theorem context: The joint assertion in sources/target.md, including the preliminary orbit assertion and Parts 1 through 4.]",
+      "lean_theorem": "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres",
+      "lean_statement_sha256": "aa8c105e94e9b5481ee1994ffcad10b992313ea6fb7dee1d0b94c179c7d4ccc4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpDistanceProfilesRationalPointsSpheres.Sanity.sharp_distance_profiles_rational_spheres_nonvacuous",
+      "justification": "The first half is the two-sided bound with error at most C/T on the sphere S^d for every d ≥ 1, together with the lower bound c/T at some point for arbitrarily large T at each fixed fraction, so the order 1/T is sharp. The second half is the final equivalence of the binary part. For every j ≥ 3 and all large T a point of the two-sphere attains the covering radius exactly when it lies in SharpDistanceProfilesRationalPointsSpheres.poles, and SharpDistanceProfilesRationalPointsSpheres.poles has six elements. \"Every sphere\" is read as positive dimension d, as fixed at the start of the claims file."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.catalanTerm",
+      "kind": "division_operator",
+      "justification": "The denominator (2l+1)^2 is a positive real for every natural l, so no division by zero can occur."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.covering",
+      "kind": "junk_value_api",
+      "justification": "The supremum is taken in the extended nonnegative reals, a complete lattice, so it is the true supremum. The theorem asserts it is finite before it uses the real value."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.density",
+      "kind": "junk_value_api",
+      "justification": "limUnder returns an arbitrary value when no limit exists. The theorem asserts that SharpDistanceProfilesRationalPointsSpheres.scaledCount converges to this value on every orbit, and the coefficient SharpDistanceProfilesRationalPointsSpheres.tailK sums over those orbits, so the value is the real limit there."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.direction",
+      "kind": "division_operator",
+      "justification": "The denominator is the height, which is positive by membership in SharpDistanceProfilesRationalPointsSpheres.primitive, so the quotient is the ordinary one."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.kappa",
+      "kind": "division_operator",
+      "justification": "The denominator is (d+1) times the volume of the unit ball in dimension d+1, which is positive for every natural d. SharpDistanceProfilesRationalPointsSpheres.kappa_pos proves that the quotient is positive for d ≥ 1."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.kernelTerm",
+      "kind": "nat_truncating_sub",
+      "justification": "The exponent d-1 is a natural subtraction and gives 0 at d = 0. The theorem assumes d ≥ 1, where the subtraction is exact."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.legTest",
+      "kind": "nat_truncating_sub",
+      "justification": "The subtractions j-1, 2j-4, 2j-3 and 2j-2 truncate for small j. The theorem uses this test for j ≥ 3 only, where all four are exact and give the rows of the table."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.limitAt",
+      "kind": "division_operator",
+      "justification": "The quotient W/U is formed under the condition 0 < U of the innermost infimum. The halves divide by the constant 2."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.limitAt",
+      "kind": "junk_value_api",
+      "justification": "The infima are taken in the extended nonnegative reals, so an empty family gives infinity, the stated convention. The square root has the argument W/U with U positive, and W is nonnegative because the motion keeps the vector on the future null cone."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.limitAt",
+      "kind": "nat_truncating_sub",
+      "justification": "The flagged subtraction k-z is between real numbers and does not truncate."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.model",
+      "kind": "division_operator",
+      "justification": "The divisor √(h·T) is positive when T > 0, since heights are positive. The theorem asserts 0 < T in the clause that uses this value. For L/T the same condition applies."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.model",
+      "kind": "junk_value_api",
+      "justification": "A real supremum is zero for an unbounded family. The theorem asserts that the value is the least upper bound of the profile values, so in the asserted windows it is the true supremum."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.moment",
+      "kind": "junk_value_api",
+      "justification": "toReal sends infinity to zero, and a nonintegrable function has integral zero. For every α in [0,1) the theorem asserts that eventually the distance is finite at every point and the integrand is integrable for every p > 0, so neither convention affects the limits."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.polarHeights",
+      "kind": "nat_truncating_sub",
+      "justification": "The flagged subtractions 2k-1 and k-1 are in the integers after a cast and do not truncate."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.radial",
+      "kind": "division_operator",
+      "justification": "The quotient by √β is one side of a disjunction whose other side is β = 0. The windows in the theorem have 0 ≤ β < 1, so whenever the quotient matters √β is positive."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.radial",
+      "kind": "junk_value_api",
+      "justification": "The square root of 2n has a nonnegative argument for every natural n. The square root of β is the ordinary one for β ≥ 0, which holds for all the fractions in the theorem."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.radialMoment",
+      "kind": "junk_value_api",
+      "justification": "A nonintegrable integrand would give zero. The theorem asserts integrability on [0,∞) at every center for every fraction in [0,1), every availability proposition and every p > 0."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.radialMoment",
+      "kind": "nat_truncating_sub",
+      "justification": "The exponent d-1 gives 0 at d = 0. The theorem assumes d ≥ 1, where the subtraction is exact."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.radialVolume",
+      "kind": "junk_value_api",
+      "justification": "A nonintegrable integrand would give zero. The theorem asserts integrability of r^(d-1) on every strict superlevel set with s ≥ 0, at every center and for every fraction in [0,1)."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.radialVolume",
+      "kind": "nat_truncating_sub",
+      "justification": "The weight r^(d-1) has exponent 0 at d = 0. The theorem assumes d ≥ 1, where the subtraction is exact."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.ratios",
+      "kind": "division_operator",
+      "justification": "The denominator is the entry n+1 in the enumeration of SharpDistanceProfilesRationalPointsSpheres.spectrum. It would be zero for an exhausted finite set. The theorem asserts that the set is infinite at every center, and all its elements are positive."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.scaledCount",
+      "kind": "division_operator",
+      "justification": "The denominator X^d vanishes at X = 0 when d ≥ 1. The theorem uses the limit as X tends to infinity, where the denominator is positive."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.scaledCount",
+      "kind": "junk_value_api",
+      "justification": "ncard is zero for an infinite set. The theorem asserts that the set of primitive vectors with height at most X is finite for every real X, so the count is the true cardinality."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres",
+      "kind": "division_operator",
+      "justification": "T is positive wherever a bound C/T or c/T, a scaled height or a window fraction is asserted, or T tends to infinity. The other divisors are heights, t ≥ 1 raised to a power, G asserted positive, q = 2^(j-2), H positive by membership in SharpDistanceProfilesRationalPointsSpheres.polarHeights, and nonzero constants."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres",
+      "kind": "junk_value_api",
+      "justification": "The real values of extended distances come with finiteness clauses, suprema with IsLUB or IsGreatest, series with Summable, and the integrals with integrability clauses. The one infinite sum over orbits is a finite sum because the statement asserts that the set of orbits is finite."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.sharp_distance_profiles_rational_spheres",
+      "kind": "nat_truncating_sub",
+      "justification": "The natural subtractions are d-1 under the hypothesis d ≥ 1 and j-2 under j ≥ 3, so both are exact."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.sigma",
+      "kind": "division_operator",
+      "justification": "The inverse is that of the total surface area in the extended nonnegative reals. The theorem asserts that the normalized measure is a probability measure, which rules out area zero and area infinity."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.spectrum",
+      "kind": "nat_truncating_sub",
+      "justification": "The flagged subtraction is between integers and is then compared with the cast of a positive natural number. It does not truncate."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.spectrum",
+      "kind": "shadows_library_name",
+      "justification": "The name also occurs in Mathlib for the spectrum of an algebra element. The declaration has its own namespace, takes a permission set and a center, and resolves to the set of positive pairings in the kernel type of the theorem."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.tailK",
+      "kind": "junk_value_api",
+      "justification": "The sum over orbits is finite because the theorem asserts that the set of orbits is finite. The integrals converge by the clause on SharpDistanceProfilesRationalPointsSpheres.kernelTerm for every fraction in [0,1) and every cutoff. The chosen representative does not matter, since permission and pairings are invariant on each orbit."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.tailSum",
+      "kind": "division_operator",
+      "justification": "The quotients L/T, h/T and -d/2 have denominator T or 2. The sum enters the theorem in the estimate for all sufficiently large T, where T is positive. The definition itself assumes nothing about T."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.tailSum",
+      "kind": "junk_value_api",
+      "justification": "The sum runs over the primitive vectors with height at most T. The theorem asserts that this set is finite for every real bound, so the series is a finite sum and cannot fall back to zero."
+    },
+    {
+      "declaration": "SharpDistanceProfilesRationalPointsSpheres.weight",
+      "kind": "division_operator",
+      "justification": "The only division is by the constant 2 in the exponent -(d+p)/2."
+    }
+  ],
+  "shipped_source_files": 291
+}

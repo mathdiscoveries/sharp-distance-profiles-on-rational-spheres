@@ -1,0 +1,177 @@
+version: "v0.4"
+project:
+  name: "Sharp distance profiles on rational spheres"
+  description: "Distance profiles, tail probabilities, limiting law and moment asymptotics for rational points on spheres in congruence and height windows, with the power-of-two leg restrictions on the two-sphere. https://mathdiscoveries.org/results/sharp-distance-profiles-on-rational-spheres"
+  authors: ["Tyler B. Hughes"]
+  license: Apache-2.0
+  responsible_maintainers: ["Tyler B. Hughes"]
+classification:
+  arxiv: ["math.NT", "math.DS"]
+  msc2020: ["11J83", "11H06", "37A17"]
+sources:
+  - title: "Sharp distance profiles on rational spheres"
+    authors: ["Tyler B. Hughes"]
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25820085"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The four parts are stated jointly in sharp_distance_profiles_rational_spheres. The library proves components including uniform_profiles, profile_sharpness and polar_distances. Companion page: https://mathdiscoveries.org/results/sharp-distance-profiles-on-rational-spheres."
+    id: "https://doi.org/10.5281/zenodo.25820085"
+  - title: "Real and Complex Analysis"
+    id: "https://openlibrary.org/books/OL2707518M/Real_and_complex_analysis"
+    authors: ["Walter Rudin"]
+    type: book
+    location: "McGraw-Hill, third edition, 1987"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "The archived proof in sources/proof.md uses dominated convergence, product integration, density in L² and complex analysis for the counting, distribution and moment arguments of sharp_distance_profiles_rational_spheres. Lean uses Mathlib for product integration in radial_identity and dominated convergence in integral_of_strict_tails. The library obtains ordinary counting via orbit_counts and the distribution via quotient_law. Lean replaces the complex analysis argument for weighted counting by averaging on the quotient and partial summation in orbit_logarithm."
+  - title: "Principles of Mathematical Analysis"
+    id: "https://openlibrary.org/books/OL5195991M/Principles_of_mathematical_analysis"
+    authors: ["Walter Rudin"]
+    type: book
+    location: "McGraw-Hill, third edition, 1976"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "The archived proof in sources/proof.md uses the inverse function theorem for the limiting distribution in sharp_distance_profiles_rational_spheres. Lean instead uses group factorization in rotation_factor and translations in affine_null."
+  - title: "The distribution of free path lengths in the periodic Lorentz gas and related lattice point problems"
+    authors:
+      - "Jens Marklof"
+      - "Andreas Strömbergsson"
+    id: "arXiv:0706.4395"
+    type: paper
+    location: "https://arxiv.org/abs/0706.4395"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorem 1.1 concerns free paths for Euclidean lattices, a related distribution problem."
+  - title: "Rational Approximation on Spheres"
+    authors:
+      - "Dmitry Kleinbock"
+      - "Keith Merrill"
+    id: "arXiv:1301.0989"
+    type: paper
+    location: "https://arxiv.org/abs/1301.0989"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "Theorem 4.1 (p. 15) gives a uniform Dirichlet bound for unrestricted rational points on spheres. Given a primitive future integral null vector, sphere_approximation independently proves this bound for all sufficiently large real height cutoffs by reducing integral frames and bounding their Gram entries. The proof of uniform_profiles uses it through upper_from_layers."
+  - title: "Directions in hyperbolic lattices"
+    authors:
+      - "Jens Marklof"
+      - "Ilya Vinogradov"
+    id: "arXiv:1409.3764"
+    type: paper
+    location: "https://arxiv.org/abs/1409.3764"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "Theorem 13 (p. 16) and Corollary 14 (p. 17) treat equidistribution of expanding spherical averages. For the congruence quotients here, rotations_open independently proves the open-set lower bound corresponding to (6.14) by mixing. For each open set U and each real r below its invariant probability, the boosted Haar rotation average assigns U mass greater than r for all sufficiently large boost parameters. The proof of quotient_law uses this bound."
+  - title: "Natural numbers represented by $\\lfloor x^2/a\\rfloor+\\lfloor y^2/b\\rfloor+\\lfloor z^2/c\\rfloor$"
+    authors:
+      - "Zhi-Wei Sun"
+    id: "arXiv:1504.01608"
+    type: paper
+    location: "https://arxiv.org/abs/1504.01608"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The proof of Lemma 2.1 quotes a three-square formula for total representation counts. The library derives unrestricted_count by its own argument."
+  - title: "Near-miss Identities and Spinor Genus Classification of Ternary Quadratic Forms with Congruence Conditions"
+    authors:
+      - "Kush Singhal"
+    id: "arXiv:2104.08798"
+    type: paper
+    location: "https://arxiv.org/abs/2104.08798"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorem 3.1 and Appendix A treat theta series of ternary forms with congruence conditions."
+  - title: "Second moment of the light-cone Siegel transform and applications"
+    authors:
+      - "Dubi Kelmer"
+      - "Shucheng Yu"
+    id: "arXiv:2212.11035"
+    type: paper
+    location: "https://arxiv.org/abs/2212.11035"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Sections 2.1–2.2 and Lemma 2.2 concern the light-cone Siegel transform and counting moments."
+  - title: "Equidistribution, covering radius, and Diophantine approximation for rational points on the sphere"
+    authors:
+      - "Claire Burrin"
+      - "Matthias Gröbner"
+    id: "arXiv:2502.17678"
+    type: paper
+    location: "https://arxiv.org/abs/2502.17678"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Proposition 1.10 treats covering exponents for unrestricted rational points on spheres of dimension at least two."
+  - title: "The covering radius of rational points of bounded height on the two-sphere"
+    authors:
+      - "Manoj Kumar N. Pai"
+    id: "doi:10.5281/zenodo.25249572"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25249572"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorem 1 treats unrestricted cumulative heights on the two-sphere (d = 2, N = 1, L = 0), a special case of the setting of the covering formula in Part 1. For all sufficiently large integer cutoffs R it gives an exact formula for the centred inradius of the convex hull of the points, and the chordal covering radius 1/√(2R) + O(1/R). The library does not evaluate its covering formula in this case."
+  - title: "Covering and Separation for Powers of the Pythagorean Angle Lattice: Pell Twins, a Ternary Invariant and √2-Twins"
+    authors:
+      - "Chetansing Rajput"
+    id: "doi:10.5281/zenodo.25448014"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25448014"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorem B(1) at power one gives the exact angular covering radius of the rational points of height at most Q on the unit circle for all sufficiently large Q, asymptotic to (2Q)^(-1/2). This is the unrestricted circle setting (d = 1, N = 1, L = 0) of Part 1, where distances are chords. The library does not evaluate its covering formula in this case."
+  - title: "The Gap Law of the Pythagorean Angle Lattice: Marked Equidistribution, the Yule–Simon Determinant Law, a Universal Spacing Distribution and Exact Arithmetic Densities"
+    authors:
+      - "Chetansing Rajput"
+    id: "doi:10.5281/zenodo.24583792"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.24583792"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "For the circle cutoff, Theorem C gives (8/π) log R² + C₂ + o(1), with an explicit constant C₂, for the sum of (RΔ)² over the gaps Δ between consecutive angles of the rational points of height at most R² in the open first quadrant with odd first coordinate. Integrating the distance over each gap relates this sum to the coefficient of log T in Part 3 at p = d for d = 1, N = 2, L = 0 and odd first coordinate. The library neither uses the sum nor evaluates the coefficient in this case."
+  - title: "Distribution of rational points on the circle of unit radius"
+    authors: ["M. A. Korolev", "A. V. Ustinov"]
+    id: "doi:10.1070/IM8839"
+    type: paper
+    location: "https://doi.org/10.1070/IM8839"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The authors study the distribution of spacings between consecutive rational points on the circle under a height bound."
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: SharpDistanceProfilesRationalPointsSpheres
+  challenge_file: Challenge.lean
+  solution_file: Solution.lean
+  comparator_config: comparator.json
+  verify_file: SharpDistanceProfilesRationalPointsSpheres/Verify.lean
+  sanity_file: SharpDistanceProfilesRationalPointsSpheres/Sanity.lean
+verification:
+  status: unchecked
+  compared_theorems: 1
+  exact_claims: 6
+  total_claims: 6
+  human_refereed: false
+  disclosure: "Generated by AI systems. No human mathematician has yet refereed the proof."
+related_formalizations: []
+status:
+  scope: "The proved library covers the preliminary assertions and all four parts of the joint statement."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lake builds the proof modules. Verify.lean reports the axioms of each declaration explicitly listed below its imports."
+      prompting_notes: "The mathematical statement and written proof accompany the library."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+  spend_usd: "not tracked"
+review:
+  status: unchecked
+  reviewers: []
+alignment:
+  namespace: SharpDistanceProfilesRationalPointsSpheres
+  theorems:
+    - name: sharp_distance_profiles_rational_spheres
+      informal: "The joint assertion in sources/target.md, including the preliminary orbit assertion and Parts 1 through 4."

@@ -1,0 +1,223 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "fe1e9d669e1d9281d164ceabba5b754983d83b7ed76094d4c67c711788f850fb",
+      "source_lines": 45,
+      "reader_sha256": "c6f494fd582f714cf5ff4b3602c318d61791b571188a49344ebac8b58eee0cfd",
+      "reader_lines": 95,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "90d2478848002d0875ac7da52676fc0f775fad06cee3162f806024aaf1623bd5",
+      "source_lines": 9,
+      "reader_sha256": "444f69b4c5d8da2b7908443ef2edc166d3a4e44a4214cf77065a4acd74bc0589",
+      "reader_lines": 10,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "b284fabd4102838ea98d5172d9fb87758564ddb97ed14735f93fe0f8641e2ef2",
+      "source_lines": 106,
+      "reader_sha256": "abf54d782deea34de384bc143dd3278b7e5d0cb687726170caf44b10e82af3a1",
+      "reader_lines": 108,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "SharpDistanceProfilesRationalPointsSpheres/BinaryProfile.lean",
+      "source_sha256": "823f70d532e3685b63b3eff234e03bbf19b48f9f0e1a5fc52557edc5dbf3f73b",
+      "source_lines": 81,
+      "reader_sha256": "823f70d532e3685b63b3eff234e03bbf19b48f9f0e1a5fc52557edc5dbf3f73b",
+      "reader_lines": 81,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "44f429ac58c5add17756306b9e05e8f2df6cb36918ed5d01176541459f10ff29",
+      "dossier_code_sha256": "7e78771f0bd69554b1a23ef17223ae678fa58d197034303d05357c3f923d9e15",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpDistanceProfilesRationalPointsSpheres/DiscreteLayers.lean",
+      "source_sha256": "84af78e86b05246898ef06fbbc72000a49527d8084f83638b863d73601bb306b",
+      "source_lines": 66,
+      "reader_sha256": "84af78e86b05246898ef06fbbc72000a49527d8084f83638b863d73601bb306b",
+      "reader_lines": 66,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "501fd4a44803a024ba1445ad223599e8276ce96adb4fec03c99cad6be5f781ed",
+      "dossier_code_sha256": "d904406373636ed478ac95812bb9c1b48178d0c84f7c32c4f0518c126923fcfb",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpDistanceProfilesRationalPointsSpheres/GaussianShell.lean",
+      "source_sha256": "16469a96ea845c35f59d094671c697c0b41ba1cc39bf4cb714a9af9e85b093ed",
+      "source_lines": 72,
+      "reader_sha256": "16469a96ea845c35f59d094671c697c0b41ba1cc39bf4cb714a9af9e85b093ed",
+      "reader_lines": 72,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "15384c7f8536bf3f61a154adf8000505a6b2b2ea1785605daee44e6c7f7a3029",
+      "dossier_code_sha256": "860115007467fea81025dcf97ec74a19fd13387a03327f0bf5910f194afa4ea5",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpDistanceProfilesRationalPointsSpheres/LightSubgroup.lean",
+      "source_sha256": "e54ffa3058323b5f2be638f869788d3dab05326993fc1b99ccd692d755939a70",
+      "source_lines": 74,
+      "reader_sha256": "e54ffa3058323b5f2be638f869788d3dab05326993fc1b99ccd692d755939a70",
+      "reader_lines": 74,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "f263361f2d8c61ab2efe3144a66a8d18f35c32df0bc49de08276e03c1711f0d1",
+      "dossier_code_sha256": "f828e44de879562b4ed9babc66f92f7a6b27e77e6df27c95e97da6a63c2da816",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpDistanceProfilesRationalPointsSpheres/MovingHit.lean",
+      "source_sha256": "22b90028b4277775e24f751c58a04cbe00fd27e91e3fbda1f7f611a6db38d9e7",
+      "source_lines": 72,
+      "reader_sha256": "22b90028b4277775e24f751c58a04cbe00fd27e91e3fbda1f7f611a6db38d9e7",
+      "reader_lines": 72,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "b52ecb9b32a3ddc66d624f5549a7cd10deb47574b079f023102f03d8ff2e3da2",
+      "dossier_code_sha256": "c31db42ab25d7a450f5f808c722ad3dc066234310f40dc8ebe2ce28f00610cd3",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpDistanceProfilesRationalPointsSpheres/RadialComparison.lean",
+      "source_sha256": "4b5512eec45614a25bb967bbea1bfe1e24d64a404ac134a63831bca37aae225f",
+      "source_lines": 84,
+      "reader_sha256": "4b5512eec45614a25bb967bbea1bfe1e24d64a404ac134a63831bca37aae225f",
+      "reader_lines": 84,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "b47a21963f8930d451dd0574935d5505cd8d43c5354945b49dda37cfbbff3dd5",
+      "dossier_code_sha256": "e967e2770f4b60bf8b4c4f085ad6a2bec1266ec4135f3403cfb8bb083ef5f726",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpDistanceProfilesRationalPointsSpheres/Reduction.lean",
+      "source_sha256": "d2329b5fbbee4803e45f534fd4b7475d3a7793e9c0e054305ac6ac3193b3ebe6",
+      "source_lines": 140,
+      "reader_sha256": "d2329b5fbbee4803e45f534fd4b7475d3a7793e9c0e054305ac6ac3193b3ebe6",
+      "reader_lines": 140,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "7dae76b6c530178d83ff15f140d60fdec666446da4afaa101caad7ab7b919a6d",
+      "dossier_code_sha256": "af9d6b8339334ec9df39e1001cba3472a8009092f77c5b2cb63d065b819655fe",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpDistanceProfilesRationalPointsSpheres/Shear.lean",
+      "source_sha256": "66324ccd110613f5a89b52716ad8b27f808c48f58bea4be3f4f5ed109ac2b528",
+      "source_lines": 134,
+      "reader_sha256": "66324ccd110613f5a89b52716ad8b27f808c48f58bea4be3f4f5ed109ac2b528",
+      "reader_lines": 134,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "a52d24b04cdbe8289fb92f205e41bec0d9b278689ce201509da6f91621e72cba",
+      "dossier_code_sha256": "8ee642aab0664e728c39e02992d7ce789f0aad366a77e38fc77f42ce676540d6",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SharpDistanceProfilesRationalPointsSpheres/fidelity-packet-record.json",
+      "source_sha256": "14528de3f52d13ace7e0e0121cc9c7135ece929b8c976d05564dc2601806ca00",
+      "source_lines": 257,
+      "reader_sha256": "6f313a6952223ba1a1938b31c9156d875a9145bec26f3a9cc6da8c620477ec23",
+      "reader_lines": 252,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "SharpDistanceProfilesRationalPointsSpheres/fidelity.json",
+      "source_sha256": "4fc91eaa74e7b97710ccdc3bb5a237f66d73f1871e970ec63ce6c80913825bec",
+      "source_lines": 284,
+      "reader_sha256": "e167bfb6027fd406dfb1b1ed41079b1c7906552efb34340dc3770a6e51034cc8",
+      "reader_lines": 255,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+    },
+    {
+      "path": "SharpDistanceProfilesRationalPointsSpheres/receipt.json",
+      "source_sha256": "eb54c976fa68c067118629d7d831d74b53e019085007ac75b6424882005c759e",
+      "source_lines": 9771,
+      "reader_sha256": "77fa6b8fca80e4850eb5331d5caeef2e4047f543be7c30e359d6b83abef1a7ea",
+      "reader_lines": 9040,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "054a862849bae4867ac60e39659a9a883a6a6bcaeb0f06f8f41744828ea12a7e",
+      "source_lines": 176,
+      "reader_sha256": "2b0b7c7e9a830855ccfed0e3386f10f7784724dc112078a55ff3a102e2a5ce5a",
+      "reader_lines": 177,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}
