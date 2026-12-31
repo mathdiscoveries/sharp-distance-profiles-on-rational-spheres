@@ -1,0 +1,110 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "single odd height",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "two ordered triples",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "strict distance comparison",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "central integrals",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "denominator": {
+      "auxiliary": false,
+      "key": "denominator",
+      "note": "",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "diagSquare": {
+      "auxiliary": false,
+      "key": "diagSquare",
+      "note": "",
+      "ratio": null,
+      "raw": "529",
+      "tex": "529",
+      "word": "five hundred twenty-nine"
+    },
+    "diagonal": {
+      "auxiliary": false,
+      "key": "diagonal",
+      "note": "",
+      "ratio": null,
+      "raw": "23",
+      "tex": "23",
+      "word": "twenty-three"
+    },
+    "first": {
+      "auxiliary": false,
+      "key": "first",
+      "note": "",
+      "ratio": null,
+      "raw": "2,5,14",
+      "tex": "2,5,14",
+      "word": null
+    },
+    "numerator": {
+      "auxiliary": false,
+      "key": "numerator",
+      "note": "",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "pole": {
+      "auxiliary": false,
+      "key": "pole",
+      "note": "",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "poleSquare": {
+      "auxiliary": false,
+      "key": "poleSquare",
+      "note": "",
+      "ratio": null,
+      "raw": "588",
+      "tex": "588",
+      "word": "five hundred eighty-eight"
+    },
+    "remainders": {
+      "auxiliary": false,
+      "key": "remainders",
+      "note": "",
+      "ratio": null,
+      "raw": "144,125,104,81,56,29",
+      "tex": "144,125,104,81,56,29",
+      "word": null
+    },
+    "second": {
+      "auxiliary": false,
+      "key": "second",
+      "note": "",
+      "ratio": null,
+      "raw": "2,10,11",
+      "tex": "2,10,11",
+      "word": null
+    }
+  }
+}
